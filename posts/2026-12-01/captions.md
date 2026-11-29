@@ -8,7 +8,7 @@ Mësoni më shumë 👉 vetario.ca
 
 ## Invall
 Dërgo ofertën. Klienti nënshkruan. ✍️
-Me Invall dërgoni oferta dhe fatura me email, klienti e nënshkruan ofertën online, dhe ka portalin e vet për pagesa online.
+Me Invall dërgoni oferta dhe fatura me email dhe klienti e nënshkruan ofertën me email. Plus portal për klientët dhe pagesa online.
 ✅ Filloni 14 ditë provë FALAS 👉 invall.ca
 #Invall #biznes #oferta #fatura #nenshkrimelektronik #Kosova #Shqiperi #softuer
 
