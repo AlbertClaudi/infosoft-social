@@ -62,7 +62,7 @@ Each brand therefore posts every 2 days.
 - Each reel uses a REAL PHOTO from assets/photos/<brand>/ as a full-screen background (slow zoom), with a dark/light shade in the brand colour so text stays readable. Set `photo="<file>.jpg"` in POSTS (tools/gen_illustrated.py); make_reel.py does the rest. ILLUS (drawn SVG) is only a fallback if a brand has no photos (`style="illus"`).
 - Rotate photos: never reuse the photo from that brand's previous post; cycle through the folder.
 - Photos were chosen by Albert from Unsplash (Unsplash License); credits in assets/photos/CREDITS.md. Only add new photos that have no recognisable faces and no logos of other companies, and add them to CREDITS.md.
-- Invall has only one photo so far – ask Albert for more (office desk, invoices, documents, laptop with charts – no faces).
+- Invall has only 3 photos so far – more welcome (office desk, invoices, documents – no faces).
 - Keep each brand's colours consistent; vary headline, tag line and features each time
 - Save to posts/YYYY-MM-DD/<brand>.mp4, push to main, then use
   https://raw.githubusercontent.com/AlbertClaudi/infosoft-social/main/posts/YYYY-MM-DD/<brand>.mp4
