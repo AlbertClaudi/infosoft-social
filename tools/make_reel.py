@@ -1,7 +1,7 @@
 """Make a 1080x1920 animated video with music for Reels + Stories.
 Usage: python3 make_reel.py OUT_DIR brand [brand ...]
 Uses POSTS and ILLUS from gen_illustrated.py (edit headlines there)."""
-import asyncio, sys, os, subprocess, random
+import asyncio, sys, os, subprocess, random, base64, glob
 from playwright.async_api import async_playwright
 sys.path.insert(0, os.path.dirname(__file__))
 from gen_illustrated import POSTS, ILLUS
@@ -37,8 +37,45 @@ li{font-size:48px;font-weight:700;background:%(fg)s;color:%(bg)s;padding:14px 26
 .cta{position:absolute;left:0;right:0;top:1530px;text-align:center;animation:up .6s 7.2s both}
 .cta div{display:inline-block;font-size:44px;font-weight:800;background:%(accent)s;color:%(tagfg)s;padding:24px 44px;border-radius:22px;animation:pulse 1.6s 7.8s ease-in-out infinite}"""
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def rgba(h, a):
+    h = h.lstrip("#"); return f"rgba({int(h[0:2],16)},{int(h[2:4],16)},{int(h[4:6],16)},{a})"
+
+def photo_for(k, v):
+    """POSTS[k]['photo'] = file name in assets/photos/<brand>/ (default: first one)."""
+    d = os.path.join(ROOT, "assets", "photos", k)
+    files = sorted(glob.glob(os.path.join(d, "*.jpg")))
+    if not files: return None
+    f = os.path.join(d, v["photo"]) if v.get("photo") else files[0]
+    return "data:image/jpeg;base64," + base64.b64encode(open(f, "rb").read()).decode()
+
+PHOTO_CSS = """
+.photo{position:absolute;inset:-40px;background-size:cover;background-position:%(pos)s;animation:kb 12s linear both}
+@keyframes kb{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.16) translateY(-30px)}}
+.shade{position:absolute;inset:0;background:linear-gradient(to bottom,%(s0)s 0%%,%(s1)s 30%%,%(s2)s 46%%,%(s3)s 62%%,%(s4)s 80%%,%(s5)s 100%%)}
+h1,.brand{text-shadow:0 4px 30px rgba(0,0,0,.35)}"""
+
+def build_photo(k, v, img):
+    lines = v["head"].split("<br>")
+    h1 = "".join(f'<span style="animation-delay:{0.8+i*0.25:.2f}s">{l}</span>' for i, l in enumerate(lines))
+    items = "".join(f'<li style="animation-delay:{2.0+i*0.55:.2f}s">{t}</li>' for i, t in enumerate(v["items"]))
+    bg = v["bg"]
+    css = CSS % v + PHOTO_CSS % dict(pos=v.get("pos", "center"), s0=rgba(bg,.94), s1=rgba(bg,.78), s2=rgba(bg,.25),
+                                     s3=rgba(bg,.15), s4=rgba(bg,.6), s5=rgba(bg,.95))
+    return f"""<html><head><style>{css}
+ul{{animation:fade .5s 5.6s reverse both}}</style></head><body>
+<div class="photo" style="background-image:url('{img}')"></div><div class="shade"></div>
+<div class="top"><div class="brand"><span class="dot"></span>{v['name']}</div>
+<div class="tag">{v['tag']}</div><h1>{h1}</h1></div>
+<ul>{items}</ul>
+<div class="cta"><div>{v['url']} →</div></div>
+</body></html>"""
+
 def build(k):
     v = dict(POSTS[k])
+    img = photo_for(k, v) if v.get("style", "photo") == "photo" else None
+    if img: return build_photo(k, v, img)
     v.setdefault("h1size", "96px")
     lines = v["head"].split("<br>")
     h1 = "".join(f'<span style="animation-delay:{0.8+i*0.25:.2f}s">{l}</span>' for i, l in enumerate(lines))
