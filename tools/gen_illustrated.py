@@ -23,22 +23,22 @@ ILLUS = {
 "krehu": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <!-- phone with booking slots -->
 <g transform="translate(190,40)">
- <rect x="0" y="0" width="240" height="440" rx="36" fill="#2E2925"/>
- <rect x="14" y="40" width="212" height="370" rx="14" fill="#FAF6EF"/>
+ <rect x="0" y="0" width="240" height="440" rx="36" fill="#2F2B27"/>
+ <rect x="14" y="40" width="212" height="370" rx="14" fill="#FAF7F2"/>
  <rect x="90" y="16" width="60" height="10" rx="5" fill="#57504A"/>
- <rect x="30" y="58" width="180" height="34" rx="8" fill="#D4A24C"/>
+ <rect x="30" y="58" width="180" height="34" rx="8" fill="#B4532A"/>
  <g fill="#E9E1D3"><rect x="30" y="108" width="84" height="40" rx="8"/><rect x="126" y="108" width="84" height="40" rx="8"/>
  <rect x="30" y="160" width="84" height="40" rx="8"/><rect x="30" y="212" width="84" height="40" rx="8"/><rect x="126" y="212" width="84" height="40" rx="8"/>
  <rect x="126" y="264" width="84" height="40" rx="8"/><rect x="30" y="316" width="84" height="40" rx="8"/></g>
  <rect x="126" y="160" width="84" height="40" rx="8" fill="#1C1917"/>
- <path d="M150 180 l10 10 l22 -22" fill="none" stroke="#D4A24C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M150 180 l10 10 l22 -22" fill="none" stroke="#B4532A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
  <rect x="30" y="264" width="84" height="40" rx="8" fill="#1C1917"/>
- <path d="M54 284 l10 10 l22 -22" fill="none" stroke="#D4A24C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M54 284 l10 10 l22 -22" fill="none" stroke="#B4532A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <!-- barber pole -->
 <g transform="translate(40,160)">
  <rect x="20" y="0" width="70" height="24" rx="10" fill="#B8B0A4"/>
- <rect x="28" y="24" width="54" height="300" fill="#FAF6EF"/>
+ <rect x="28" y="24" width="54" height="300" fill="#FAF7F2"/>
  <g fill="#C8423B"><path d="M28 24 L82 64 L82 104 L28 64 Z"/><path d="M28 124 L82 164 L82 204 L28 164 Z"/><path d="M28 224 L82 264 L82 304 L28 264 Z"/></g>
  <g fill="#2F5DA8"><path d="M28 74 L82 114 L82 134 L28 94 Z"/><path d="M28 174 L82 214 L82 234 L28 194 Z"/></g>
  <rect x="20" y="324" width="70" height="24" rx="10" fill="#B8B0A4"/>
@@ -46,14 +46,14 @@ ILLUS = {
 <!-- scissors -->
 <g transform="translate(470,330) rotate(-30)">
  <path d="M0 0 L95 -18 L100 -8 Z" fill="#C9CED4"/><path d="M0 0 L95 18 L100 8 Z" fill="#AEB4BB"/>
- <circle cx="-30" cy="-26" r="24" fill="none" stroke="#D4A24C" stroke-width="12"/>
- <circle cx="-30" cy="26" r="24" fill="none" stroke="#D4A24C" stroke-width="12"/>
+ <circle cx="-30" cy="-26" r="24" fill="none" stroke="#B4532A" stroke-width="12"/>
+ <circle cx="-30" cy="26" r="24" fill="none" stroke="#B4532A" stroke-width="12"/>
  <circle cx="0" cy="0" r="7" fill="#57504A"/>
 </g>
 <!-- comb -->
 <g transform="translate(330,520) rotate(-8)">
- <rect x="0" y="0" width="230" height="34" rx="12" fill="#D4A24C"/>
- <g fill="#D4A24C"><rect x="10" y="28" width="9" height="46" rx="4"/><rect x="28" y="28" width="9" height="46" rx="4"/><rect x="46" y="28" width="9" height="46" rx="4"/><rect x="64" y="28" width="9" height="46" rx="4"/><rect x="82" y="28" width="9" height="46" rx="4"/><rect x="100" y="28" width="9" height="46" rx="4"/><rect x="118" y="28" width="9" height="46" rx="4"/><rect x="136" y="28" width="9" height="46" rx="4"/><rect x="154" y="28" width="9" height="46" rx="4"/><rect x="172" y="28" width="9" height="46" rx="4"/><rect x="190" y="28" width="9" height="46" rx="4"/><rect x="208" y="28" width="9" height="46" rx="4"/></g>
+ <rect x="0" y="0" width="230" height="34" rx="12" fill="#B4532A"/>
+ <g fill="#B4532A"><rect x="10" y="28" width="9" height="46" rx="4"/><rect x="28" y="28" width="9" height="46" rx="4"/><rect x="46" y="28" width="9" height="46" rx="4"/><rect x="64" y="28" width="9" height="46" rx="4"/><rect x="82" y="28" width="9" height="46" rx="4"/><rect x="100" y="28" width="9" height="46" rx="4"/><rect x="118" y="28" width="9" height="46" rx="4"/><rect x="136" y="28" width="9" height="46" rx="4"/><rect x="154" y="28" width="9" height="46" rx="4"/><rect x="172" y="28" width="9" height="46" rx="4"/><rect x="190" y="28" width="9" height="46" rx="4"/><rect x="208" y="28" width="9" height="46" rx="4"/></g>
 </g>
 </svg>""",
 "tapline": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
@@ -278,7 +278,7 @@ POSTS = {
    tag="The all-in-one winery platform",
    head="90 days free.<br>Then just<br>CA$30/month.", h1size="70px",
    items=["Built for wineries","Everything in one place","Or CA$300/year","Start your free trial"], url="winery.infosofttech.ca"),
- "krehu": dict(style="illus",bg="#1C1917",fg="#FAF6EF",accent="#D4A24C",tagfg="#1C1917",name="Krehu",
+ "krehu": dict(style="illus",bg="#17130F",fg="#FAF7F2",accent="#B4532A",tagfg="#FAF7F2",name="Krehu",
    tag="Për berberë dhe sallone bukurie",
    head="Klientët<br>rezervojnë<br>vetë.", h1size="88px",
    items=["Rezervime online 24/7","Kalendari i ditës","Klientët dhe stafi","14 ditë falas"], url="krehu.com"),

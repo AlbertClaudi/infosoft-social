@@ -65,7 +65,15 @@ Each brand therefore posts every 2 days.
 - 14 days free, no card needed; ready in about 5 minutes
 - Site: krehu.com
 - No photos yet: uses the drawn illustration (style="illus", ILLUS["krehu"]: phone with booking slots, barber pole, scissors, comb). Vary the illustration each time. Photos welcome later (tools, chairs, salon interior – no faces).
-- Colours: bg #1C1917 (charcoal), fg #FAF6EF (cream), accent #D4A24C (gold)
+- Colours (from the Krehu app, 2026-12-04): bg #17130F (dark sidebar), fg #FAF7F2 (cream), accent #B4532A (rust, logo and buttons), tagfg #FAF7F2. Logo: white scissors on a rust rounded square.
+- Also confirmed from app screenshots (2026-12-04):
+  - Services grouped by category (e.g. Flokë, Mjekër), each with duration and price
+  - Booking link can go in the Instagram bio, on Facebook and Google Maps, and be sent on WhatsApp/Viber
+  - Salon profile: name, type (e.g. berber), city, phone, address, Instagram, "about" text shown on the booking page, working hours per day
+  - Clients with email get an automatic reminder 24 hours before; others can be reminded with one click via WhatsApp or Viber
+  - An appointment can be sent via WhatsApp, Viber, SMS or email, rescheduled, cancelled or marked as no-show; record amount paid, tip and method (cash/card), then "Përfundo dhe paguaj"
+  - Reports: income, tips, cash/card, completed, online bookings, cancelled/no-shows; by worker (appointments, income, tips, commission); most requested services; by day; filter today/this week/this month/30 days
+  - Subscription paid by card via Stripe; remaining trial days are not lost when you activate early
 
 ### Elirin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for Elirin)
 - AI marketing platform for businesses (an AI Marketing Agent that helps plan, create, review and publish social media marketing)
