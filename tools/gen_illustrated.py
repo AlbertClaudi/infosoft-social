@@ -278,7 +278,7 @@ POSTS = {
    tag="The all-in-one winery platform",
    head="90 days free.<br>Then just<br>CA$30/month.", h1size="70px",
    items=["Built for wineries","Everything in one place","Or CA$300/year","Start your free trial"], url="winery.infosofttech.ca"),
- "krehu": dict(style="illus",bg="#17130F",fg="#FAF7F2",accent="#B4532A",tagfg="#FAF7F2",name="Krehu",
+ "krehu": dict(photo="brick-wood-shop.jpg",bg="#17130F",fg="#FAF7F2",accent="#B4532A",tagfg="#FAF7F2",name="Krehu",
    tag="Për berberë dhe sallone bukurie",
    head="Klientët<br>rezervojnë<br>vetë.", h1size="88px",
    items=["Rezervime online 24/7","Kalendari i ditës","Klientët dhe stafi","14 ditë falas"], url="krehu.com"),

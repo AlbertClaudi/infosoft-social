@@ -35,3 +35,13 @@ All photos from Unsplash, used under the Unsplash License (free for commercial u
 - calculator-envelope.jpg – cht-gsml – https://unsplash.com/photos/rMubJVYu9Wc
 - calculator-receipts.jpg – cht-gsml – https://unsplash.com/photos/amZGVqf0cGw
 - warehouse.jpg – ashley – https://unsplash.com/photos/_ZRWgz-a60Q
+
+## krehu (added 2026-12-04; Unsplash License, no faces, no other companies' logos)
+- black-silver-chair.jpg – Joshua Lawrence – https://unsplash.com/photos/dU6eE_j2My8
+- brick-wood-shop.jpg – František Čaník – https://unsplash.com/photos/k6RsU8om2UE
+- brown-chairs.jpg – JJ Shev – https://unsplash.com/photos/VrxWLZnCcBA
+- chair-white-room.jpg – Caio Coelho – https://unsplash.com/photos/OOKPHqAICKA
+- chairs-sinks.jpg – T – https://unsplash.com/photos/fa0DqQ91dWU
+- modern-salon.jpg – Barney Goodman – https://unsplash.com/photos/_Fy7Kq0w6OI
+- chair-brick.jpg – Nathon Oski – https://unsplash.com/photos/EW_rqoSdDes
+- empty-barbershop.jpg – Barney Goodman – https://unsplash.com/photos/AXurvQTtO3Y

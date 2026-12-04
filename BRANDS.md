@@ -64,7 +64,7 @@ Each brand therefore posts every 2 days.
 - Price: Kosovo €24.50 per year; Albania 2.300 L per year (paid once a year)
 - 14 days free, no card needed; ready in about 5 minutes
 - Site: krehu.com
-- No photos yet: uses the drawn illustration (style="illus", ILLUS["krehu"]: phone with booking slots, barber pole, scissors, comb). Vary the illustration each time. Photos welcome later (tools, chairs, salon interior – no faces).
+- Photos: assets/photos/krehu/ (8 Unsplash photos of empty barbershops/salons, added 2026-12-04; credits in CREDITS.md). Rotate like the other brands. ILLUS["krehu"] (phone with booking slots, barber pole, scissors, comb) stays as a fallback.
 - Colours (from the Krehu app, 2026-12-04): bg #17130F (dark sidebar), fg #FAF7F2 (cream), accent #B4532A (rust, logo and buttons), tagfg #FAF7F2. Logo: white scissors on a rust rounded square.
 - Also confirmed from app screenshots (2026-12-04):
   - Services grouped by category (e.g. Flokë, Mjekër), each with duration and price
