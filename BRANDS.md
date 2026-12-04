@@ -9,12 +9,13 @@ The same video is published twice:
 - as a **Reel** (instagram type reel, shouldShareToFeed true, caption + hashtags, thumbnailOffset 9000) at 10:00 / 10:05 / 10:10
 - as a **Story** (instagram type story, shouldShareToFeed false, no caption) at 10:30 / 10:35 / 10:40
 All automated posts carry the Buffer tag **autopost** (id 6b0720ea08b04d1b69799024). Use only that tag to decide the rotation, so manual posts by Albert are ignored.
-Buffer free plan allows 10 scheduled posts at once: one day of group A = 6, group B = 4.
+Buffer free plan allows 10 scheduled posts at once: one day of group A = 6, group B = 6 (since Krehu joined, 2026-12-04).
+**Schedule only ONE day ahead (since 2026-12-04):** each run schedules tomorrow only, after today's posts have gone out. If tomorrow already has autopost posts, do nothing. Never schedule two days at once (6 + 6 = 12 > 10).
 
 ## Rotation
 Two groups, alternating days, at 10:00 America/Vancouver (5 min apart):
 - **Group A:** Vetario (10:00), Invall (10:05), Ontexi (10:10)
-- **Group B:** TapLine (10:00), Winery Suite (10:05)
+- **Group B:** TapLine (10:00), Winery Suite (10:05), Krehu (10:10)
 
 Each brand therefore posts every 2 days.
 
@@ -49,6 +50,22 @@ Each brand therefore posts every 2 days.
 - All-in-one platform for wineries
 - 90-day free trial, then CA$30/month or CA$300/year
 - Site: winery.infosofttech.ca
+
+### Krehu – Albanian language, Kosovo & Albania (added 2026-12-04, group B)
+- Online booking and business management for barbers and beauty salons (berberë dhe sallone bukurie) in Kosovo and Albania
+- Tagline on site: "Klientët rezervojnë vetë. Ti vetëm punon."
+- Online booking 24/7: a booking link (krehu.com/s/emri-yt) to share on Instagram, Facebook and WhatsApp; clients choose service, worker and time
+- Day calendar: all workers in one view; add walk-ins and phone bookings
+- Clients: history, visit count, loyalty points, notes (e.g. hair colour)
+- Staff and schedules: each worker's schedule, services and commission %
+- Payments and tips: cash or card, in € or lekë
+- Reports: income by day, worker and service; commissions; no-shows
+- Unlimited bookings, unlimited staff, email confirmation for clients
+- Price: Kosovo €24.50 per year; Albania 2.300 L per year (paid once a year)
+- 14 days free, no card needed; ready in about 5 minutes
+- Site: krehu.com
+- No photos yet: uses the drawn illustration (style="illus", ILLUS["krehu"]: phone with booking slots, barber pole, scissors, comb). Vary the illustration each time. Photos welcome later (tools, chairs, salon interior – no faces).
+- Colours: bg #1C1917 (charcoal), fg #FAF6EF (cream), accent #D4A24C (gold)
 
 ### Elirin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for Elirin)
 - AI marketing platform for businesses (an AI Marketing Agent that helps plan, create, review and publish social media marketing)
