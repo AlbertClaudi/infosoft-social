@@ -234,14 +234,14 @@ POSTS = {
    tag="For Canadian construction",
    head="Clock in.<br>Clock out.<br>Get building.", h1size="66px",
    items=["Employee clock in / out","Time tracking for your crew","One platform for the business"], url="canada.infosofttech.ca"),
- "tapline": dict(photo="taps.jpg",bg="#1B1410",fg="#FBF3E4",accent="#F2A541",tagfg="#1B1410",name="TapLine",
-   tag="Built for breweries in Canada",
-   head="Brewhouse<br>to doorstep.<br>One platform.", h1size="70px",
-   items=["Your staff","Your production","Your deliveries","CA$290/yr or CA$29/mo"], url="tapline.ca"),
- "winery": dict(photo="tanks.jpg",bg="#3A0F1E",fg="#FBF1F3",accent="#E8B4C0",tagfg="#3A0F1E",name="Winery Suite",
-   tag="Made for wineries",
-   head="Run your<br>winery from<br>one place.", h1size="70px",
-   items=["90-day free trial","All-in-one platform","Then CA$30/month","Or CA$300/year"], url="winery.infosofttech.ca"),
+ "tapline": dict(photo="amber-pour.jpg",bg="#1B1410",fg="#FBF3E4",accent="#F2A541",tagfg="#1B1410",name="TapLine",
+   tag="All-in-one for Canadian breweries",
+   head="Less juggling.<br>More brewing.", h1size="76px",
+   items=["Staff in one place","Production in one place","Deliveries in one place","CA$29/mo or CA$290/yr"], url="tapline.ca"),
+ "winery": dict(photo="barrel-wall.jpg",bg="#3A0F1E",fg="#FBF1F3",accent="#E8B4C0",tagfg="#3A0F1E",name="Winery Suite",
+   tag="The all-in-one winery platform",
+   head="90 days free.<br>Then just<br>CA$30/month.", h1size="70px",
+   items=["Built for wineries","Everything in one place","Or CA$300/year","Start your free trial"], url="winery.infosofttech.ca"),
 }
 
 HTML = """<html><head><style>%(css)s</style></head><body>
