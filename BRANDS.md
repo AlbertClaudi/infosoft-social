@@ -85,11 +85,11 @@ Each brand therefore posts every 2 days.
 - Resident portal ("Portali i banorit", hyrjet.com/banori): residents see balance and payments on their phone with an access code; summary can be shared on Viber or WhatsApp
 - Optional VAT (TVSH), not applied for NGOs; currencies: euro, lek, Macedonian denar, dollar (changeable later in Settings)
 - 14 days free, no card needed, nothing to install; first invoice only after the trial
-- Price after trial, per unit: 1–50 units €0.50 per apartment/premises, €0.20 per garage; 51+ units €0.30 / €0.15. The site does NOT say per month or per year – do not put prices on posts until Albert confirms the period.
+- Price after trial, PER MONTH per unit (period confirmed by Albert 2026-12-05): 1–50 units €0.50/month per apartment or premises, €0.20/month per garage; 51+ units €0.30/month per apartment or premises, €0.15/month per garage
 - Operated by Infosoft Technology Inc.
 - Site: hyrjet.com
-- No photos yet: uses the drawn ILLUS["hyrjet"] (building facade with green/red windows, phone with resident portal, key), style="illus". Vary it each time (new arrangement, other objects from the building world: stairs, mailboxes, garage door, calendar, receipt). Add Unsplash photos of building exteriors/entrances (no faces, no logos) to assets/photos/hyrjet/ when available.
-- Colours (provisional, chosen 2026-12-05 – the site has no brand colours to copy; Albert to confirm): bg #0F2433 (deep navy), fg #F4F7F5, accent #2DB87A (paid green), tagfg #0F2433.
+- No photos yet: uses the drawn ILLUS["hyrjet"] in the style of the hyrjet.com hero (warm orange apartment block with cream/yellow windows, green "paid" bars, a blue and a brown building beside it, tree, sun, white "paid" and "€ payment" cards), style="illus". Vary it each time (new arrangement, other objects from the building world: stairs, mailboxes, garage door, calendar, receipt). Add Unsplash photos of building exteriors/entrances (no faces, no logos) to assets/photos/hyrjet/ when available.
+- Colours (from the hyrjet.com hero, screenshot sent by Albert 2026-12-05): bg #FFEFE1 (cream-peach), fg #3B2A26 (dark brown text), accent #E8553A (orange-red: "në rregull", buttons, "14 ditë falas" pill), tagfg #FFFFFF. Illustration palette: facade #F6A27E→#EE8A68, roof #B65A3E, windows #FFE4A8/#FFD27A, paid green #7BBF6A, door #5A2F25, sun #FFD481, blue building #8CA3D6. Light background like Invall.
 
 ### Elirin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for Elirin)
 - AI marketing platform for businesses (an AI Marketing Agent that helps plan, create, review and publish social media marketing)
