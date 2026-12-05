@@ -20,6 +20,41 @@ li:before{content:'';width:12px;height:12px;border-radius:50%%;background:%(acce
 .url{font-size:32px;font-weight:700;background:%(fg)s;color:%(bg)s;display:inline-block;padding:16px 28px;border-radius:14px}"""
 
 ILLUS = {
+"hyrjet": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
+<!-- apartment building facade: green = paid, red = debt -->
+<g transform="translate(70,40)">
+ <rect x="0" y="0" width="300" height="540" rx="10" fill="#E8EEF2"/>
+ <rect x="-14" y="-14" width="328" height="26" rx="8" fill="#B9C6CF"/>
+ <g fill="#2DB87A">
+  <rect x="30" y="40" width="70" height="70" rx="8"/><rect x="200" y="40" width="70" height="70" rx="8"/>
+  <rect x="115" y="140" width="70" height="70" rx="8"/><rect x="200" y="140" width="70" height="70" rx="8"/>
+  <rect x="30" y="240" width="70" height="70" rx="8"/><rect x="115" y="240" width="70" height="70" rx="8"/>
+  <rect x="30" y="340" width="70" height="70" rx="8"/><rect x="200" y="340" width="70" height="70" rx="8"/>
+ </g>
+ <g fill="#E04F4F">
+  <rect x="115" y="40" width="70" height="70" rx="8"/><rect x="30" y="140" width="70" height="70" rx="8"/>
+  <rect x="200" y="240" width="70" height="70" rx="8"/><rect x="115" y="340" width="70" height="70" rx="8"/>
+ </g>
+ <rect x="110" y="440" width="80" height="100" rx="6" fill="#0F2433"/>
+ <circle cx="175" cy="492" r="5" fill="#2DB87A"/>
+</g>
+<!-- phone: resident portal -->
+<g transform="translate(400,250) rotate(6)">
+ <rect x="0" y="0" width="170" height="310" rx="28" fill="#1B3A4F"/>
+ <rect x="11" y="32" width="148" height="256" rx="12" fill="#F4F7F5"/>
+ <rect x="60" y="13" width="50" height="8" rx="4" fill="#3E5F74"/>
+ <rect x="26" y="52" width="118" height="20" rx="6" fill="#0F2433"/>
+ <rect x="26" y="88" width="118" height="54" rx="10" fill="#2DB87A"/>
+ <path d="M66 115 l12 12 l26 -26" fill="none" stroke="#F4F7F5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#D5DEE4"><rect x="26" y="158" width="118" height="16" rx="5"/><rect x="26" y="184" width="90" height="16" rx="5"/><rect x="26" y="210" width="118" height="16" rx="5"/><rect x="26" y="236" width="70" height="16" rx="5"/></g>
+</g>
+<!-- key -->
+<g transform="translate(450,140) rotate(-25)">
+ <circle cx="0" cy="0" r="30" fill="none" stroke="#F2C14E" stroke-width="13"/>
+ <rect x="26" y="-7" width="100" height="14" rx="6" fill="#F2C14E"/>
+ <rect x="100" y="0" width="12" height="26" rx="4" fill="#F2C14E"/><rect x="80" y="0" width="12" height="20" rx="4" fill="#F2C14E"/>
+</g>
+</svg>""",
 "krehu": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <!-- phone with booking slots -->
 <g transform="translate(190,40)">
@@ -282,6 +317,10 @@ POSTS = {
    tag="Për berberë dhe sallone bukurie",
    head="Klientët<br>rezervojnë<br>vetë.", h1size="88px",
    items=["Rezervime online 24/7","Kalendari i ditës","Klientët dhe stafi","14 ditë falas"], url="krehu.com"),
+ "hyrjet": dict(style="illus",bg="#0F2433",fg="#F4F7F5",accent="#2DB87A",tagfg="#0F2433",name="Hyrjet",
+   tag="Për administratorët e pallateve",
+   head="Pallati juaj,<br>në rregull<br>çdo muaj.", h1size="84px",
+   items=["Banesat, lokalet, garazhet","Pagesat dhe borxhet","Portali i banorit","14 ditë falas"], url="hyrjet.com"),
 }
 
 HTML = """<html><head><style>%(css)s</style></head><body>

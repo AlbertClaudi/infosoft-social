@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from gen_illustrated import POSTS, ILLUS
 
 SECS, FPS = 12, 30
-MOOD = {"tapline": "bright", "winery": "calm", "vetario": "warm", "invall": "bright", "ontexi": "warm", "krehu": "bright"}
+MOOD = {"tapline": "bright", "winery": "calm", "vetario": "warm", "invall": "bright", "ontexi": "warm", "krehu": "bright", "hyrjet": "calm"}
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
 body{width:1080px;height:1920px;font-family:'Inter',sans-serif;background:%(bg)s;color:%(fg)s;position:relative;overflow:hidden}
