@@ -24,7 +24,7 @@ BRANDS = {
                 bg="#FAF7F2", fg="#17130F", accent="#B4532A", blog="Blogu i Krehu",
                 tagline="Këshilla për berberë dhe sallone bukurie në Kosovë dhe Shqipëri", cta="Provo 14 ditë falas në krehu.com", more="Lexo më shumë"),
  "hyrjet": dict(host="blog.hyrjet.com", name="Hyrjet", site="https://hyrjet.com", lang="sq",
-                bg="#0F2433", fg="#F4F7F5", accent="#2DB87A", blog="Blogu i Hyrjet",
+                bg="#FFEFE1", fg="#3B2A26", accent="#E8553A", blog="Blogu i Hyrjet",
                 tagline="Këshilla për administratorët e pallateve dhe banorët", cta="Provo 14 ditë falas në hyrjet.com", more="Lexo më shumë"),
  "elirin": dict(host="blog.elirin.ca", name="Elirin", site="https://elirin.ca", lang="en",
                 bg="#14122B", fg="#F5F3FF", accent="#A78BFA", blog="Elirin Blog",

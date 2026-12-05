@@ -94,4 +94,6 @@ Një herë në disa muaj, ndani një përmbledhje të thjeshtë: sa para u mblod
 
 Kjo listë bëhet shumë më e lehtë kur gjithçka është në një vend. **Hyrjet** është program për mirëmbajtjen e pallateve: regjistroni hyrjet, banesat, lokalet dhe garazhet, vendosni tarifat dhe periudhat e pagesës, dhe balancet llogariten automatikisht. Me pamjen me ngjyra shihni menjëherë kush ka paguar e kush jo, ndërsa banorët hyjnë me kod dhe shohin borxhet e pagesat e tyre në telefon. Pasqyrën e pagesave mund ta ndani me Viber ose WhatsApp.
 
+Pas provës falas, çmimi është nga €0.50 në muaj për banesë ose lokal dhe €0.20 në muaj për garazh (për pallatet me 51 e më shumë njësi: €0.30 dhe €0.15).
+
 👉 Provojeni falas për 14 ditë, pa kartelë, në **[hyrjet.com](https://hyrjet.com)**.
