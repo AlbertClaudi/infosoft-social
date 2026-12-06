@@ -90,6 +90,7 @@ Each brand therefore posts every 2 days.
 - Site: hyrjet.com
 - No photos yet: uses the drawn ILLUS["hyrjet"] in the style of the hyrjet.com hero (warm orange apartment block with cream/yellow windows, green "paid" bars, a blue and a brown building beside it, tree, sun, white "paid" and "€ payment" cards), style="illus". Vary it each time (new arrangement, other objects from the building world: stairs, mailboxes, garage door, calendar, receipt). Add Unsplash photos of building exteriors/entrances (no faces, no logos) to assets/photos/hyrjet/ when available.
 - Colours (from the hyrjet.com hero, screenshot sent by Albert 2026-12-05): bg #FFEFE1 (cream-peach), fg #3B2A26 (dark brown text), accent #E8553A (orange-red: "në rregull", buttons, "14 ditë falas" pill), tagfg #FFFFFF. Illustration palette: facade #F6A27E→#EE8A68, roof #B65A3E, windows #FFE4A8/#FFD27A, paid green #7BBF6A, door #5A2F25, sun #FFD481, blue building #8CA3D6. Light background like Invall.
+- Logos (sent by Albert 2026-12-05) in assets/logos/hyrjet/: hyrjet-logo.png (4 orange rounded squares, the 4th green #3F8F5A with a white check, + "Hyrjet" in dark brown; transparent background – use on light backgrounds), hyrjet-logo-bardhe.png (white squares + white "Hyrjet" with a dark purple #2B1C3F check square on orange #E8553A), hyrjet-ikona-aplikacioni-1024.png (app icon). POSTS["hyrjet"] has logo="hyrjet-logo.png", so the reel shows the real logo instead of dot + name (any brand can use logo="<file>" from assets/logos/<brand>/).
 
 ### Elirin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for Elirin)
 - AI marketing platform for businesses (an AI Marketing Agent that helps plan, create, review and publish social media marketing)
@@ -108,3 +109,4 @@ Each brand therefore posts every 2 days.
 - Save to posts/YYYY-MM-DD/<brand>.mp4, push to main, then use
   https://raw.githubusercontent.com/AlbertClaudi/infosoft-social/main/posts/YYYY-MM-DD/<brand>.mp4
 - Check frames of every video (1.5s, 4.5s, 9s) before scheduling: no overlapping text, photo visible, CTA readable
+- Square 1080x1080 version (feed/Facebook, on request only): python3 tools/make_square.py <brand> <out_dir>

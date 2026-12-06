@@ -4,7 +4,7 @@ Uses POSTS and ILLUS from gen_illustrated.py (edit headlines there)."""
 import asyncio, sys, os, subprocess, random, base64, glob
 from playwright.async_api import async_playwright
 sys.path.insert(0, os.path.dirname(__file__))
-from gen_illustrated import POSTS, ILLUS
+from gen_illustrated import POSTS, ILLUS, brand_html
 
 SECS, FPS = 12, 30
 MOOD = {"tapline": "bright", "winery": "calm", "vetario": "warm", "invall": "bright", "ontexi": "warm", "krehu": "bright", "hyrjet": "calm"}
@@ -66,7 +66,7 @@ def build_photo(k, v, img):
     return f"""<html><head><style>{css}
 ul{{animation:fade .5s 5.6s reverse both}}</style></head><body>
 <div class="photo" style="background-image:url('{img}')"></div><div class="shade"></div>
-<div class="top"><div class="brand"><span class="dot"></span>{v['name']}</div>
+<div class="top"><div class="brand">{brand_html(k, v, 84)}</div>
 <div class="tag">{v['tag']}</div><h1>{h1}</h1></div>
 <ul>{items}</ul>
 <div class="cta"><div>{v['url']} →</div></div>
@@ -90,7 +90,7 @@ def build(k):
     return f"""<html><head><style>{css}
 ul{{animation:fade .5s 5.6s reverse both}}</style></head><body>
 <div class="glow"></div>{parts}
-<div class="top"><div class="brand"><span class="dot"></span>{v['name']}</div>
+<div class="top"><div class="brand">{brand_html(k, v, 84)}</div>
 <div class="tag">{v['tag']}</div><h1>{h1}</h1></div>
 <div class="artwrap"><div class="art">{art}</div></div>
 <ul>{items}</ul>

@@ -1,7 +1,7 @@
 """Render 1080x1080 Instagram posts with brand illustrations.
 Usage: python3 gen_illustrated.py OUT_DIR [brand ...]
 Edit POSTS below for new headlines; ILLUS holds the SVG art per brand."""
-import asyncio, sys, os
+import asyncio, sys, os, base64
 from playwright.async_api import async_playwright
 
 CSS = """*{margin:0;padding:0;box-sizing:border-box}
@@ -333,15 +333,25 @@ POSTS = {
    tag="Për berberë dhe sallone bukurie",
    head="Klientët<br>rezervojnë<br>vetë.", h1size="88px",
    items=["Rezervime online 24/7","Kalendari i ditës","Klientët dhe stafi","14 ditë falas"], url="krehu.com"),
- "hyrjet": dict(style="illus",bg="#FFEFE1",fg="#3B2A26",accent="#E8553A",tagfg="#FFFFFF",name="Hyrjet",
+ "hyrjet": dict(style="illus",bg="#FFEFE1",fg="#3B2A26",accent="#E8553A",tagfg="#FFFFFF",name="Hyrjet",logo="hyrjet-logo.png",
    tag="Për administratorët e pallateve",
    head="Pallati juaj,<br>në rregull<br>çdo muaj.", h1size="84px",
    items=["Banesat, lokalet, garazhet","Pagesat dhe borxhet","Portali i banorit","14 ditë falas"], url="hyrjet.com"),
 }
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def brand_html(k, v, height):
+    """Logo image if POSTS[k]['logo'] is set (file in assets/logos/<brand>/), else dot + name."""
+    if v.get("logo"):
+        f = os.path.join(ROOT, "assets", "logos", k, v["logo"])
+        data = base64.b64encode(open(f, "rb").read()).decode()
+        return f'<img src="data:image/png;base64,{data}" style="height:{height}px;display:block" alt="{v["name"]}">'
+    return f'<span class="dot"></span>{v["name"]}'
+
 HTML = """<html><head><style>%(css)s</style></head><body>
 <div class="glow"></div><div class="art">%(art)s</div>
-<div class="wrap"><div class="brand"><span class="dot"></span>%(name)s</div>
+<div class="wrap"><div class="brand">%(brandhtml)s</div>
 <div class="tag">%(tag)s</div><h1>%(head)s</h1><ul>%(items)s</ul>
 <div class="foot"><div class="url">%(url)s →</div></div></div></body></html>"""
 
@@ -352,7 +362,7 @@ async def main(out, brands):
         pg = await b.new_page(viewport={"width":1080,"height":1080})
         for k in brands:
             v = dict(POSTS[k]); v.setdefault("h1size","76px"); v["css"] = CSS % v; v["art"] = ILLUS[k]
-            v["items"] = "".join(f"<li>{i}</li>" for i in v["items"])
+            v["items"] = "".join(f"<li>{i}</li>" for i in v["items"]); v["brandhtml"] = brand_html(k, v, 64)
             await pg.set_content(HTML % v)
             await pg.screenshot(path=f"{out}/{k}.png")
         await b.close()
