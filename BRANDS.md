@@ -74,6 +74,19 @@ Each brand therefore posts every 2 days.
   - An appointment can be sent via WhatsApp, Viber, SMS or email, rescheduled, cancelled or marked as no-show; record amount paid, tip and method (cash/card), then "Përfundo dhe paguaj"
   - Reports: income, tips, cash/card, completed, online bookings, cancelled/no-shows; by worker (appointments, income, tips, commission); most requested services; by day; filter today/this week/this month/30 days
   - Subscription paid by card via Stripe; remaining trial days are not lost when you activate early
+- Confirmed by Albert 2026-12-07 (info sheet; not yet on the krehu.com homepage):
+  - For barbers, beauty salons and salons that do both
+  - **AI assistant in Albanian, 24/7, for clients:** clients write in the chat, the AI gives free times and prices and makes the booking itself
+  - **AI for the owner:** add, cancel and move appointments, change prices, services and staff schedules, get reports, just by writing to it
+  - The AI assistant is free for now ("falas për momentin"); never say it is free forever
+  - Calendar with month view (squares) and day view; new bookings appear in the calendar immediately
+  - Booking page per salon (krehu.com/s/emri-i-sallonit) for the Instagram bio and WhatsApp
+  - Automatic email reminder 24 hours before, plus a ready-made message for WhatsApp and Viber
+  - Clients: visit history, loyalty points, notes (e.g. hair colour, allergies)
+  - Client can cancel the appointment themselves with the link in their email
+  - Payments: cash or card, tips, income by staff, service and day
+- CTA: "Provoje FALAS 👉 krehu.com"
+- Preferred hashtags (pick 6–8): #krehu #berber #barbershop #barber #salonbukurie #salon #prishtina #kosova #tirana #shqiperi #rezervimeonline
 
 ### Hyrjet – Albanian language, Kosovo, Albania, North Macedonia, Montenegro & diaspora (added 2026-12-05, group A)
 - Maintenance and payment management for residential buildings (pallate), for building administrators and residents
@@ -88,6 +101,22 @@ Each brand therefore posts every 2 days.
 - Price after trial, PER MONTH per unit (period confirmed by Albert 2026-12-05): 1–50 units €0.50/month per apartment or premises, €0.20/month per garage; 51+ units €0.30/month per apartment or premises, €0.15/month per garage
 - Operated by Infosoft Technology Inc.
 - Site: hyrjet.com
+- Confirmed by Albert 2026-12-07 (info sheet; not yet on the hyrjet.com homepage):
+  - For administrators of buildings and entrances (pallate dhe hyrje), most of them NGOs (OJQ)
+  - Debt is calculated automatically for every unit
+  - Resident portal: resident logs in with the apartment code and sees their own debt and payments
+  - **AI assistant in Albanian, 24/7, for residents:** tells them their debt and unpaid months; reads photos or PDFs of bank payment slips (fletëpagesa) and lowers the debt immediately (the administrator then confirms); does not accept the same slip twice; sends the administration messages about faults (defekte), complaints and requests
+  - **AI assistant for the administrator:** add or remove payments, lock/unlock units, confirm payment slips, debt reports, just by writing to it
+  - Residents' messages show as a ✉ mark on the apartment's square in the panel
+  - FOBs (door and lift chips): Hyrjet marks them active or locked according to payment and due date, and unlocks them again after payment
+  - Payment request with a due date for the whole entrance; reports; optional VAT
+  - The AI assistant is free for now ("falas për momentin"); never say it is free forever
+- RULES for Hyrjet posts (Albert, 2026-12-07):
+  - NEVER say residents pay online or by card in Hyrjet: there is no online payment. The resident pays at the bank and sends the payment slip.
+  - NEVER say Hyrjet "opens or closes the doors itself" in every building. Physical FOB locking only works when the building's chip system is connected to Hyrjet. Write e.g. "FOB-at mund të çkyçen automatikisht sipas pagesës".
+- CTA: "Provoje FALAS 👉 hyrjet.com"
+- Preferred hashtags (pick 6–8): #hyrjet #pallati #ndertesa #administrata #mirembajtja #banesa #prishtina #kosova #tirana #shqiperi
+- Colours: Albert's 2026-12-07 sheet lists blue #2335a8, dark blue #1a2780, sand #eadfca, cream #f7f5f0, which differ from the orange hero colours above. Keep the current orange colours in reels until Albert confirms the switch to blue.
 - No photos yet: uses the drawn ILLUS["hyrjet"] in the style of the hyrjet.com hero (warm orange apartment block with cream/yellow windows, green "paid" bars, a blue and a brown building beside it, tree, sun, white "paid" and "€ payment" cards), style="illus". Vary it each time (new arrangement, other objects from the building world: stairs, mailboxes, garage door, calendar, receipt). Add Unsplash photos of building exteriors/entrances (no faces, no logos) to assets/photos/hyrjet/ when available.
 - Colours (from the hyrjet.com hero, screenshot sent by Albert 2026-12-05): bg #FFEFE1 (cream-peach), fg #3B2A26 (dark brown text), accent #E8553A (orange-red: "në rregull", buttons, "14 ditë falas" pill), tagfg #FFFFFF. Illustration palette: facade #F6A27E→#EE8A68, roof #B65A3E, windows #FFE4A8/#FFD27A, paid green #7BBF6A, door #5A2F25, sun #FFD481, blue building #8CA3D6. Light background like Invall.
 - Logos (sent by Albert 2026-12-05) in assets/logos/hyrjet/: hyrjet-logo.png (4 orange rounded squares, the 4th green #3F8F5A with a white check, + "Hyrjet" in dark brown; transparent background – use on light backgrounds), hyrjet-logo-bardhe.png (white squares + white "Hyrjet" with a dark purple #2B1C3F check square on orange #E8553A), hyrjet-ikona-aplikacioni-1024.png (app icon). POSTS["hyrjet"] has logo="hyrjet-logo.png", so the reel shows the real logo instead of dot + name (any brand can use logo="<file>" from assets/logos/<brand>/).
@@ -109,6 +138,12 @@ Each brand therefore posts every 2 days.
 - Workflow: Business → Campaign → Content → Review → Publication → Results
 - Site: elirin.ca
 - No prices, no free-trial claims, and do not claim TikTok, LinkedIn, X or video-editor support (not launched yet)
+
+## Rules for Krehu and Hyrjet posts (Albert, 2026-12-07)
+- Language: Albanian. Tone: simple, friendly, few emoji, short sentences.
+- Never invent prices, discounts, customer numbers or testimonials.
+- Every post ends with "Provoje FALAS" and the site link (or "linku në bio").
+- Support contact (if needed): support@infosofttech.ca
 
 ## Images (since 2026-11-28: real photos, not drawings)
 - Each reel uses a REAL PHOTO from assets/photos/<brand>/ as a full-screen background (slow zoom), with a dark/light shade in the brand colour so text stays readable. Set `photo="<file>.jpg"` in POSTS (tools/gen_illustrated.py); make_reel.py does the rest. ILLUS (drawn SVG) is only a fallback if a brand has no photos (`style="illus"`).
