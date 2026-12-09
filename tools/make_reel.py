@@ -97,6 +97,21 @@ ul{{animation:fade .5s 5.6s reverse both}}</style></head><body>
 <div class="cta"><div>{v['url']} →</div></div>
 </body></html>"""
 
+MUSIC_EXT = (".mp3", ".m4a", ".wav", ".aac", ".ogg")
+
+def pick_track(out, k):
+    """Rotate through assets/music/ (light royalty-free songs chosen by Albert).
+    Each brand gets a different song on the same day, and the song moves on every post day.
+    Returns None when the folder is empty -> fallback to the generated music (music.py)."""
+    d = os.path.join(ROOT, "assets", "music")
+    tracks = sorted(f for f in glob.glob(os.path.join(d, "*")) if f.lower().endswith(MUSIC_EXT))
+    if not tracks: return None
+    import datetime
+    try: day = datetime.date.fromisoformat(os.path.basename(os.path.normpath(out))[:10]).toordinal()
+    except ValueError: day = 0
+    order = sys.argv[2:].index(k) if k in sys.argv[2:] else 0
+    return tracks[(day * 4 + order) % len(tracks)]
+
 async def render(k, out):
     frames = f"/tmp/frames_{k}"; os.makedirs(frames, exist_ok=True)
     async with async_playwright() as p:
@@ -109,7 +124,16 @@ async def render(k, out):
             await pg.screenshot(path=f"{frames}/{f:04d}.jpg", type="jpeg", quality=92)
         await b.close()
     wav = f"/tmp/{k}.wav"
-    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "music.py"), wav, str(SECS), MOOD.get(k, "warm"), str(sum(map(ord, k)) % 7)], check=True)
+    track = pick_track(out, k)
+    if track:
+        # real royalty-free song from assets/music/: cut 12 s, soft fades, quiet and even volume
+        start = float(os.environ.get("MUSIC_START", "0"))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(start), "-t", str(SECS), "-i", track,
+                        "-af", f"afade=t=in:d=0.8,afade=t=out:st={SECS-1.5}:d=1.5,loudnorm=I=-20:TP=-2:LRA=11",
+                        "-ar", "44100", "-ac", "2", wav], check=True)
+        print(f"music {k}: {os.path.basename(track)}")
+    else:
+        subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "music.py"), wav, str(SECS), MOOD.get(k, "warm"), str(sum(map(ord, k)) % 7)], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", f"{frames}/%04d.jpg", "-i", wav,
                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
                     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", f"{out}/{k}.mp4"], check=True)
