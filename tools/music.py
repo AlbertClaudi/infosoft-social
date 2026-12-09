@@ -8,10 +8,12 @@ from scipy.signal import butter, lfilter, fftconvolve
 SR = 44100
 def midi(n): return 440.0 * 2 ** ((n - 69) / 12)
 
+# Light version (Albert, 2026-12-09): no kick, no shaker, slower, soft piano-like notes, quieter.
+LIGHT = True
 PROGS = {
- "warm":   (92,  [[48,55,64,71],[45,52,60,67],[41,48,57,64],[43,50,59,64]]),   # Cmaj7 Am7 Fmaj7 G
- "bright": (100, [[50,57,66,69],[47,54,62,66],[43,50,59,62],[45,52,61,64]]),   # D Bm G A
- "calm":   (80,  [[45,52,60,64],[41,48,57,60],[48,55,64,67],[43,50,59,62]]),   # Am F C G
+ "warm":   (76,  [[48,55,64,71],[45,52,60,67],[41,48,57,64],[43,50,59,64]]),   # Cmaj7 Am7 Fmaj7 G
+ "bright": (84, [[50,57,66,69],[47,54,62,66],[43,50,59,62],[45,52,61,64]]),   # D Bm G A
+ "calm":   (68,  [[45,52,60,64],[41,48,57,60],[48,55,64,67],[43,50,59,62]]),   # Am F C G
 }
 
 def env(n, a, r):
@@ -60,14 +62,15 @@ def make(seconds, mood="warm", seed=0):
         arp = [ch[1]+12, ch[2]+12, ch[3]+12, ch[2]+12, ch[1]+24, ch[3]+12, ch[2]+12, ch[3]+12]
         if rng.random() < .5: arp = arp[::-1]
         for i, n in enumerate(arp):
+            if LIGHT and i % 2: continue
             pl = pluck(midi(n)); pan = 0.5 + 0.3*np.sin(i)
             add(L, pl, t0 + i*beat/2, 0.09*(1-pan)*2*(0.8 if i%2 else 1)); add(R, pl, t0 + i*beat/2, 0.09*pan*2*(0.8 if i%2 else 1))
-        if b >= 1:
+        if b >= 1 and not LIGHT:
             for q in range(4):
                 if q in (0, 2): add(L, kick(), t0+q*beat, 0.22); add(R, kick(), t0+q*beat, 0.22)
                 sh = shaker(rng); add(L, sh, t0+q*beat+beat/2, 0.05); add(R, sh, t0+q*beat+beat/2, 0.04)
     # soft low-pass + reverb
-    b, a = butter(2, 7000/(SR/2))
+    b, a = butter(2, (4500 if LIGHT else 7000)/(SR/2))
     L, R = lfilter(b, a, L), lfilter(b, a, R)
     n = int(1.6*SR); ir = rng.standard_normal(n) * np.exp(-np.arange(n)/SR*3.5)
     irR = rng.standard_normal(n) * np.exp(-np.arange(n)/SR*3.5)
@@ -75,7 +78,7 @@ def make(seconds, mood="warm", seed=0):
     R = R + 0.18*fftconvolve(R, irR)[:len(R)]/np.sqrt(n)*20
     x = np.stack([L, R], 1)[:int(seconds*SR)]
     fade = env(len(x), 0.8, 1.5); x *= fade[:, None]
-    x /= np.max(np.abs(x)) + 1e-9; x *= 0.8
+    x /= np.max(np.abs(x)) + 1e-9; x *= (0.5 if LIGHT else 0.8)
     return (x*32767).astype(np.int16)
 
 if __name__ == "__main__":
