@@ -336,11 +336,11 @@ ILLUS = {
 }
 
 POSTS = {
- "vetario": dict(photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
+ "vetario": dict(design="01-klinika.png",photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
    tag="Për klinikat veterinare",
    head="Më pak letra.<br>Më shumë<br>kujdes.", h1size="70px",
    items=["Pacientët dhe pronarët","Terminet e ditës","Faturat","Raportet"], url="vetario.ca"),
- "invall": dict(photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
+ "invall": dict(design="01-ai-lexon-faturat.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
    tag="Provoje 14 ditë FALAS",
    head="Pagat, banka,<br>pagesat.<br>Në rregull.", h1size="70px",
    items=["Pagat","Banka dhe pagesat","Shpenzimet","TVSH dhe raportet"], url="invall.ca"),

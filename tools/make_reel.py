@@ -72,8 +72,40 @@ ul{{animation:fade .5s 5.6s reverse both}}</style></head><body>
 <div class="cta"><div>{v['url']} →</div></div>
 </body></html>"""
 
+DESIGN_CSS = """*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;font-family:'Inter',sans-serif;background:%(bg)s;color:%(fg)s;position:relative;overflow:hidden}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{0%%{opacity:0;transform:scale(.85)}70%%{opacity:1;transform:scale(1.02)}100%%{opacity:1;transform:scale(1)}}
+@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.045)}}
+@keyframes kb{from{transform:scale(1.25)}to{transform:scale(1.4)}}
+@keyframes pulse{0%%,100%%{transform:scale(1)}50%%{transform:scale(1.06)}}
+.bgimg{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(40px);animation:kb 12s linear both}
+.shade{position:absolute;inset:0;background:%(shade)s}
+.brand{position:absolute;left:90px;top:200px;font-family:'Inter Display','Inter';font-weight:800;font-size:56px;letter-spacing:-1px;display:flex;align-items:center;gap:18px;color:%(fg)s;animation:fade .6s .2s both}
+.dot{width:26px;height:26px;border-radius:7px;background:%(accent)s}
+.card{position:absolute;left:60px;top:400px;width:960px;height:960px;animation:pop .9s .4s both}
+.card img{width:100%%;height:100%%;border-radius:36px;box-shadow:0 30px 80px rgba(0,0,0,.45);display:block;animation:zoom 11s 1.3s ease-in-out both}
+.cta{position:absolute;left:0;right:0;top:1530px;text-align:center;animation:up .6s 3s both}
+.cta div{display:inline-block;font-size:44px;font-weight:800;background:%(accent)s;color:%(tagfg)s;padding:24px 44px;border-radius:22px;animation:pulse 1.6s 3.6s ease-in-out infinite}"""
+
+def build_design(k, v):
+    """POSTS[k]['design'] = a finished square post design (PNG) in assets/designs/<brand>/:
+    shown whole on a blurred copy of itself, slow zoom, CTA below. Text stays as Albert designed it."""
+    v = dict(v, **v.get("design_colors", {}))  # colours for the frame around the design (optional)
+    f = os.path.join(ROOT, "assets", "designs", k, v["design"])
+    img = "data:image/png;base64," + base64.b64encode(open(f, "rb").read()).decode()
+    css = DESIGN_CSS % dict(v, shade=rgba(v["bg"], .62))
+    return f"""<html><head><style>{css}</style></head><body>
+<div class="bgimg" style="background-image:url('{img}')"></div><div class="shade"></div>
+<div class="brand">{brand_html(k, v, 84)}</div>
+<div class="card"><img src="{img}"></div>
+<div class="cta"><div>{v['url']} →</div></div>
+</body></html>"""
+
 def build(k):
     v = dict(POSTS[k])
+    if v.get("design"): return build_design(k, v)
     img = photo_for(k, v) if v.get("style", "photo") == "photo" else None
     if img: return build_photo(k, v, img)
     v.setdefault("h1size", "96px")

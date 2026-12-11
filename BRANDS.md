@@ -27,12 +27,32 @@ Each brand therefore posts every 2 days.
 - Site: vetario.ca
 - Topics OK: patient (animal) records, medical history, appointments, invoicing, clients, reports
 - No price on posts
+- Confirmed by Albert 2026-12-11 (his own post designs in assets/designs/vetario/):
+  - In Albanian, for Kosovo and Albania: patients, appointments, invoices, stock (stoku) and reports, + AI (Vetario AI)
+  - Vetario AI · staff assistant: ask in Albanian (e.g. today's appointments, unpaid invoices, what is running low in stock); answers only from the clinic's own data
+  - SOAP notes by dictation: you dictate, AI writes, you approve
+  - Inventory: shows what is running low, what expires soon and how much to order; order list ready for approval
+  - Invoices: invoices, payments and debts of every owner, in EUR or Lek
+  - Owner report: visits, revenue, debts and most requested services, with a summary from AI
+  - Patient card: full history in one place; search by name, phone or microchip
+  - OFFER: the first 10 clinics get the AI free for 1 full year (staff assistant, SOAP dictation, inventory, owner report); register by 10 January 2027; valid with an active Vetario Pro subscription. Never mention it after 2027-01-10.
 
 ### Invall – Albanian language, Kosovo & Albania
 - Business management: invoices, offers, projects, stock, expenses, payments, bank, payroll, VAT (TVSH), reports, client portal, e-signature, online payments
 - Invoices/offers sent by email; client can sign offer/acceptance via email
 - 14-day free trial
 - Site: invall.ca
+- Confirmed by Albert 2026-12-11 (his own post designs in assets/designs/invall/):
+  - "Kontabilitet me AI për Kosovën"; in Albanian, no contract, no install
+  - Price: €24.50/year with AI included (limited offer -50%, from €49); "14 ditë falas · €24.50/vit"
+  - AI reads invoices from a photo: supplier, NUI, VAT 8% / 18%, items, straight into the books (Libri i Blerjes), no typing
+  - Modules: invoices, offers, projects, stock, expenses, payments, bank, payroll, VAT & ATK, reports, e-signature, AI agent
+  - AI agent: ask in plain Albanian (e.g. VAT to pay this month, who owes you over 30 days)
+  - EDI assistant: the AI agent checks the books and prepares the VAT declaration figures before you open EDI; you approve and submit
+  - Offers signed by the client by email; accepted offer becomes an invoice in one click
+  - Payroll: pension trust (5% + 5%) and wage tax calculated automatically, payslips by email, ready for WM/CM
+  - For accountants: all client companies in one panel, switch company with one click
+  - Getting started: register at invall.ca, add the company (NUI and details), start with the first invoice with AI
 
 ### Ontexi – English, Canada
 - All-in-one business management platform for Canadian construction businesses
@@ -145,6 +165,13 @@ Each brand therefore posts every 2 days.
 - Never invent prices, discounts, customer numbers or testimonials.
 - Every post ends with "Provoje FALAS" and the site link (or "linku në bio").
 - Support contact (if needed): support@infosofttech.ca
+
+## Ready designs (Albert, 2026-12-11): Vetario and Invall
+- Albert made finished square post designs: assets/designs/vetario/ (9 designs, 01–10 without 08) and assets/designs/invall/ (10 designs).
+- On each Vetario / Invall day, use the NEXT design in file order whose "Posted:" line in assets/designs/<brand>/captions.md is empty: set `design="<file>.png"` in POSTS (keep the other keys), run make_reel.py as usual (it shows the design whole, on a blurred copy of itself, with music and the CTA), use the caption from captions.md as written, then fill in "Posted: YYYY-MM-DD" and commit it.
+- Do not write a new headline/tag/features for these brands while designs remain. The text inside a design must not be changed.
+- Skip vetario 02-oferta-ai.png if the post date is after 2027-01-10.
+- When all designs of a brand are posted, remove `design=` from POSTS and go back to photo reels.
 
 ## Images (since 2026-11-28: real photos, not drawings)
 - Each reel uses a REAL PHOTO from assets/photos/<brand>/ as a full-screen background (slow zoom), with a dark/light shade in the brand colour so text stays readable. Set `photo="<file>.jpg"` in POSTS (tools/gen_illustrated.py); make_reel.py does the rest. ILLUS (drawn SVG) is only a fallback if a brand has no photos (`style="illus"`).
