@@ -4,7 +4,7 @@ One design per Invall day, in file order (01 → 10). Use the caption below as t
 After posting, fill in "Posted:" with the post date. When all are posted, go back to photo reels.
 
 ## 01-ai-lexon-faturat.png
-Posted:
+Posted: 2026-12-13
 Fotografo faturën. AI bën pjesën tjetër. 📸
 Invall e lexon faturën nga fotoja: furnitorin, NUI-në, TVSH-në 8% / 18% dhe artikujt. Të gjitha shkojnë në libra, pa shtypje.
 ✅ 14 ditë FALAS 👉 invall.ca

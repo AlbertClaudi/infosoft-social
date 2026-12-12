@@ -5,7 +5,7 @@ After posting, fill in "Posted:" with the post date. When all are posted, go bac
 02 (offer) must never be posted after 2027-01-10.
 
 ## 01-klinika.png
-Posted:
+Posted: 2026-12-13
 Klinika juaj veterinare, në një vend. 🐾
 Pacientët, terminet, faturat, stoku dhe raportet, në shqip, për Kosovën dhe Shqipërinë. Tani edhe me Vetario AI.
 Zbuloni Vetario 👉 vetario.ca

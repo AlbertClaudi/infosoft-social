@@ -10,3 +10,8 @@ If this folder has no songs, the generated music from tools/music.py is used ins
 ## Credits
 | File | Title / artist | Source | License |
 |---|---|---|---|
+| adding-the-sun.mp3 | Adding the Sun | FreePD.com, via github.com/0lhi/FreePD (Miscellaneous/) | CC0 1.0 (public domain) |
+| trip-up-north.mp3 | Trip Up North | FreePD.com, via github.com/0lhi/FreePD (Miscellaneous/) | CC0 1.0 (public domain) |
+| martini-sunset.mp3 | Martini Sunset | FreePD.com, via github.com/0lhi/FreePD (Miscellaneous/) | CC0 1.0 (public domain) |
+| wisdom-in-the-sun.mp3 | Wisdom in the Sun | FreePD.com, via github.com/0lhi/FreePD (Miscellaneous/) | CC0 1.0 (public domain) |
+| study-and-relax.mp3 | Study and Relax | FreePD.com, via github.com/0lhi/FreePD (Miscellaneous/) | CC0 1.0 (public domain) |

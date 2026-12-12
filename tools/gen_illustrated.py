@@ -22,81 +22,78 @@ li:before{content:'';width:12px;height:12px;border-radius:50%%;background:%(acce
 ILLUS = {
 "hyrjet": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="hyF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6A27E"/><stop offset="1" stop-color="#EE8A68"/></linearGradient></defs>
-<!-- sun top left -->
-<circle cx="80" cy="70" r="56" fill="#FFE9C2"/><circle cx="80" cy="70" r="38" fill="#FFD481"/>
+<!-- sun top right -->
+<circle cx="560" cy="64" r="50" fill="#FFE9C2"/><circle cx="560" cy="64" r="34" fill="#FFD481"/>
 <!-- ground -->
-<ellipse cx="310" cy="592" rx="300" ry="14" fill="#E9CDBA"/>
-<!-- brown neighbour building far left -->
-<g transform="translate(10,300)">
- <rect x="0" y="0" width="100" height="282" rx="10" fill="#B07A5E"/>
- <g fill="#F3D9B8"><rect x="16" y="22" width="26" height="26" rx="5"/><rect x="58" y="22" width="26" height="26" rx="5"/><rect x="16" y="68" width="26" height="26" rx="5"/><rect x="58" y="68" width="26" height="26" rx="5"/><rect x="16" y="114" width="26" height="26" rx="5"/><rect x="58" y="114" width="26" height="26" rx="5"/></g>
+<ellipse cx="310" cy="594" rx="300" ry="13" fill="#E9CDBA"/>
+<!-- blue neighbour building -->
+<g transform="translate(14,250)">
+ <rect x="0" y="0" width="96" height="334" rx="10" fill="#8CA3D6"/>
+ <g fill="#E6ECF8"><rect x="14" y="20" width="26" height="26" rx="5"/><rect x="56" y="20" width="26" height="26" rx="5"/><rect x="14" y="64" width="26" height="26" rx="5"/><rect x="56" y="64" width="26" height="26" rx="5"/><rect x="14" y="108" width="26" height="26" rx="5"/><rect x="56" y="108" width="26" height="26" rx="5"/><rect x="14" y="152" width="26" height="26" rx="5"/><rect x="56" y="152" width="26" height="26" rx="5"/></g>
 </g>
-<!-- main orange building, centre -->
-<g transform="translate(130,120)">
- <rect x="-10" y="0" width="300" height="30" rx="10" fill="#B65A3E"/>
- <rect x="0" y="26" width="280" height="436" rx="12" fill="url(#hyF)"/>
+<!-- orange building, left-centre -->
+<g transform="translate(96,170)">
+ <rect x="-8" y="0" width="226" height="26" rx="10" fill="#B65A3E"/>
+ <rect x="0" y="22" width="210" height="392" rx="12" fill="url(#hyF)"/>
  <g fill="#FFE4A8">
-  <rect x="24" y="52" width="44" height="44" rx="7"/><rect x="118" y="52" width="44" height="44" rx="7"/><rect x="212" y="52" width="44" height="44" rx="7"/>
-  <rect x="24" y="118" width="44" height="44" rx="7"/><rect x="212" y="118" width="44" height="44" rx="7"/>
-  <rect x="118" y="184" width="44" height="44" rx="7"/><rect x="212" y="184" width="44" height="44" rx="7"/>
+  <rect x="22" y="48" width="40" height="40" rx="7"/><rect x="85" y="48" width="40" height="40" rx="7"/><rect x="148" y="48" width="40" height="40" rx="7"/>
+  <rect x="22" y="110" width="40" height="40" rx="7"/><rect x="148" y="110" width="40" height="40" rx="7"/>
+  <rect x="22" y="172" width="40" height="40" rx="7"/><rect x="85" y="172" width="40" height="40" rx="7"/><rect x="148" y="172" width="40" height="40" rx="7"/>
+  <rect x="22" y="234" width="40" height="40" rx="7"/><rect x="148" y="234" width="40" height="40" rx="7"/>
  </g>
- <g fill="#FFD27A"><rect x="118" y="118" width="44" height="44" rx="7"/><rect x="24" y="184" width="44" height="44" rx="7"/></g>
+ <!-- highlighted apartment (the resident's) -->
+ <rect x="81" y="106" width="48" height="48" rx="9" fill="none" stroke="#E8553A" stroke-width="5"/>
+ <rect x="85" y="110" width="40" height="40" rx="7" fill="#FFD27A"/>
+ <rect x="85" y="234" width="40" height="40" rx="7" fill="#FFD27A"/>
  <g fill="#7BBF6A">
-  <rect x="24" y="88" width="44" height="8" rx="3"/><rect x="118" y="88" width="44" height="8" rx="3"/><rect x="212" y="88" width="44" height="8" rx="3"/>
-  <rect x="24" y="154" width="44" height="8" rx="3"/><rect x="118" y="154" width="44" height="8" rx="3"/><rect x="212" y="154" width="44" height="8" rx="3"/>
-  <rect x="24" y="220" width="44" height="8" rx="3"/><rect x="118" y="220" width="44" height="8" rx="3"/><rect x="212" y="220" width="44" height="8" rx="3"/>
+  <rect x="22" y="80" width="40" height="8" rx="3"/><rect x="85" y="80" width="40" height="8" rx="3"/><rect x="148" y="80" width="40" height="8" rx="3"/>
+  <rect x="22" y="142" width="40" height="8" rx="3"/><rect x="85" y="142" width="40" height="8" rx="3"/><rect x="148" y="142" width="40" height="8" rx="3"/>
+  <rect x="22" y="204" width="40" height="8" rx="3"/><rect x="148" y="204" width="40" height="8" rx="3"/>
+  <rect x="22" y="266" width="40" height="8" rx="3"/><rect x="148" y="266" width="40" height="8" rx="3"/>
  </g>
- <!-- shop (lokal) on ground floor with awning -->
- <rect x="16" y="258" width="110" height="20" rx="4" fill="#E8553A"/>
- <g fill="#FFFFFF" opacity=".55"><rect x="24" y="258" width="14" height="20"/><rect x="52" y="258" width="14" height="20"/><rect x="80" y="258" width="14" height="20"/><rect x="108" y="258" width="14" height="20"/></g>
- <rect x="24" y="280" width="94" height="70" rx="5" fill="#FFF1DC"/>
- <!-- mailboxes -->
- <g transform="translate(150,272)">
-  <rect x="0" y="0" width="112" height="66" rx="6" fill="#5A2F25"/>
-  <g fill="#D9B9A6"><rect x="6" y="6" width="30" height="24" rx="3"/><rect x="41" y="6" width="30" height="24" rx="3"/><rect x="76" y="6" width="30" height="24" rx="3"/><rect x="6" y="36" width="30" height="24" rx="3"/><rect x="41" y="36" width="30" height="24" rx="3"/><rect x="76" y="36" width="30" height="24" rx="3"/></g>
-  <g fill="#3B2A26"><rect x="12" y="14" width="18" height="4" rx="2"/><rect x="47" y="14" width="18" height="4" rx="2"/><rect x="82" y="14" width="18" height="4" rx="2"/><rect x="12" y="44" width="18" height="4" rx="2"/><rect x="47" y="44" width="18" height="4" rx="2"/><rect x="82" y="44" width="18" height="4" rx="2"/></g>
- </g>
- <!-- garage doors -->
- <g transform="translate(16,366)">
-  <rect x="0" y="0" width="118" height="96" rx="6" fill="#C9A48E"/>
-  <g stroke="#B08A74" stroke-width="5"><line x1="6" y1="20" x2="112" y2="20"/><line x1="6" y1="40" x2="112" y2="40"/><line x1="6" y1="60" x2="112" y2="60"/><line x1="6" y1="80" x2="112" y2="80"/></g>
- </g>
- <!-- entrance door + stairs -->
- <rect x="168" y="352" width="76" height="12" rx="6" fill="#B65A3E"/>
- <rect x="178" y="364" width="56" height="80" rx="5" fill="#5A2F25"/><line x1="206" y1="368" x2="206" y2="444" stroke="#7A4536" stroke-width="3"/>
- <rect x="166" y="444" width="80" height="9" rx="3" fill="#D9B9A6"/><rect x="158" y="453" width="96" height="9" rx="3" fill="#CDAA95"/>
+ <!-- entrance with canopy and stairs -->
+ <rect x="62" y="310" width="86" height="12" rx="6" fill="#B65A3E"/>
+ <rect x="74" y="322" width="62" height="84" rx="5" fill="#5A2F25"/><line x1="105" y1="326" x2="105" y2="406" stroke="#7A4536" stroke-width="3"/>
+ <rect x="62" y="400" width="86" height="8" rx="3" fill="#D9B9A6"/><rect x="54" y="406" width="102" height="8" rx="3" fill="#CDAA95"/>
 </g>
-<!-- tree right -->
-<rect x="440" y="500" width="10" height="86" fill="#6B3E2E"/><circle cx="445" cy="486" r="34" fill="#7BBF6A"/><circle cx="470" cy="506" r="22" fill="#8FCB7E"/>
-<!-- three step cards, right side, stacked -->
-<g font-family="Inter,sans-serif" font-weight="800">
- <g transform="translate(440,70) rotate(4)">
-  <rect x="0" y="0" width="160" height="78" rx="14" fill="#FFFFFF"/>
-  <circle cx="34" cy="39" r="21" fill="#E8553A"/><text x="34" y="47" font-size="24" fill="#FFFFFF" text-anchor="middle">1</text>
-  <rect x="66" y="28" width="76" height="10" rx="5" fill="#C9B8AA"/><rect x="66" y="46" width="52" height="10" rx="5" fill="#E6D8CC"/>
- </g>
- <g transform="translate(450,172) rotate(-3)">
-  <rect x="0" y="0" width="160" height="78" rx="14" fill="#FFFFFF"/>
-  <circle cx="34" cy="39" r="21" fill="#E8553A"/><text x="34" y="47" font-size="24" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="70" y="50" font-size="30" fill="#3B2A26">€</text><rect x="96" y="30" width="48" height="10" rx="5" fill="#C9B8AA"/><rect x="96" y="46" width="34" height="10" rx="5" fill="#E6D8CC"/>
- </g>
- <g transform="translate(440,274) rotate(3)">
-  <rect x="0" y="0" width="160" height="78" rx="14" fill="#FFFFFF"/>
-  <circle cx="34" cy="39" r="21" fill="#7BBF6A"/>
-  <path d="M24 39 l7 7 l14 -14" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="82" cy="32" r="10" fill="#C9B8AA"/><rect x="70" y="46" width="24" height="12" rx="6" fill="#C9B8AA"/>
-  <rect x="104" y="30" width="40" height="10" rx="5" fill="#C9B8AA"/><rect x="104" y="46" width="28" height="10" rx="5" fill="#E6D8CC"/>
- </g>
+<!-- dashed line from the resident's window to the phone -->
+<path d="M230 300 C 290 280, 300 230, 350 220" fill="none" stroke="#E8553A" stroke-width="4" stroke-dasharray="6 7" stroke-linecap="round"/>
+<!-- phone: resident portal -->
+<g transform="translate(350,110) rotate(6)">
+ <rect x="0" y="0" width="200" height="380" rx="30" fill="#3B2A26"/>
+ <rect x="12" y="34" width="176" height="316" rx="14" fill="#FFFFFF"/>
+ <rect x="76" y="14" width="48" height="8" rx="4" fill="#6B5550"/>
+ <!-- header -->
+ <rect x="24" y="48" width="152" height="40" rx="10" fill="#E8553A"/>
+ <rect x="38" y="60" width="70" height="8" rx="4" fill="#FFFFFF"/><rect x="38" y="73" width="44" height="6" rx="3" fill="#FFFFFF" opacity=".7"/>
+ <!-- access code boxes -->
+ <g fill="#F1E2D6"><rect x="28" y="100" width="30" height="34" rx="6"/><rect x="64" y="100" width="30" height="34" rx="6"/><rect x="100" y="100" width="30" height="34" rx="6"/><rect x="136" y="100" width="30" height="34" rx="6"/></g>
+ <g fill="#3B2A26"><circle cx="43" cy="117" r="5"/><circle cx="79" cy="117" r="5"/><circle cx="115" cy="117" r="5"/><circle cx="151" cy="117" r="5"/></g>
+ <!-- balance -->
+ <rect x="24" y="148" width="152" height="58" rx="10" fill="#FFF4EA"/>
+ <text x="38" y="190" font-family="Inter,sans-serif" font-weight="800" font-size="30" fill="#3B2A26">€</text>
+ <rect x="64" y="164" width="92" height="10" rx="5" fill="#C9B8AA"/><rect x="64" y="182" width="60" height="10" rx="5" fill="#E6D8CC"/>
+ <!-- months paid -->
+ <g fill="#7BBF6A"><rect x="24" y="220" width="32" height="26" rx="6"/><rect x="64" y="220" width="32" height="26" rx="6"/><rect x="104" y="220" width="32" height="26" rx="6"/><rect x="144" y="220" width="32" height="26" rx="6"/><rect x="24" y="254" width="32" height="26" rx="6"/><rect x="64" y="254" width="32" height="26" rx="6"/></g>
+ <g fill="#F6B9A8"><rect x="104" y="254" width="32" height="26" rx="6"/><rect x="144" y="254" width="32" height="26" rx="6"/></g>
+ <!-- share button -->
+ <rect x="24" y="296" width="152" height="38" rx="19" fill="#3B2A26"/>
+ <path d="M70 315 l14 -8 v16 z" fill="#FFFFFF"/><rect x="92" y="310" width="54" height="10" rx="5" fill="#FFFFFF"/>
 </g>
-<!-- dashed path linking the steps -->
-<path d="M520 150 q-30 10 -10 24 M520 252 q30 10 10 24" fill="none" stroke="#E8553A" stroke-width="4" stroke-dasharray="6 7" stroke-linecap="round"/>
-<!-- calendar card bottom left -->
-<g transform="translate(60,470) rotate(-6)">
- <rect x="0" y="0" width="130" height="110" rx="12" fill="#FFFFFF"/>
- <rect x="0" y="0" width="130" height="28" rx="12" fill="#E8553A"/><rect x="0" y="16" width="130" height="12" fill="#E8553A"/>
- <g fill="#7BBF6A"><rect x="14" y="40" width="22" height="18" rx="4"/><rect x="42" y="40" width="22" height="18" rx="4"/><rect x="70" y="40" width="22" height="18" rx="4"/><rect x="98" y="40" width="22" height="18" rx="4"/><rect x="14" y="64" width="22" height="18" rx="4"/><rect x="42" y="64" width="22" height="18" rx="4"/></g>
- <g fill="#F1E2D6"><rect x="70" y="64" width="22" height="18" rx="4"/><rect x="98" y="64" width="22" height="18" rx="4"/><rect x="14" y="88" width="22" height="14" rx="4"/><rect x="42" y="88" width="22" height="14" rx="4"/></g>
+<!-- chat bubble (share summary) -->
+<g transform="translate(470,470) rotate(-4)">
+ <rect x="0" y="0" width="128" height="74" rx="18" fill="#7BBF6A"/>
+ <path d="M24 70 l-10 22 l30 -18 z" fill="#7BBF6A"/>
+ <rect x="18" y="20" width="84" height="10" rx="5" fill="#FFFFFF"/><rect x="18" y="40" width="56" height="10" rx="5" fill="#FFFFFF" opacity=".8"/>
 </g>
+<!-- key with code tag -->
+<g transform="translate(300,520) rotate(-18)">
+ <circle cx="0" cy="0" r="22" fill="none" stroke="#B65A3E" stroke-width="10"/>
+ <rect x="20" y="-5" width="80" height="10" rx="4" fill="#B65A3E"/>
+ <rect x="78" y="4" width="8" height="18" rx="2" fill="#B65A3E"/><rect x="92" y="4" width="8" height="14" rx="2" fill="#B65A3E"/>
+</g>
+<!-- small tree -->
+<rect x="250" y="520" width="8" height="66" fill="#6B3E2E"/><circle cx="254" cy="508" r="26" fill="#7BBF6A"/>
 </svg>""",
 "krehu": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <!-- phone with booking slots -->
@@ -344,10 +341,10 @@ POSTS = {
    tag="Provoje 14 ditë FALAS",
    head="Pagat, banka,<br>pagesat.<br>Në rregull.", h1size="70px",
    items=["Pagat","Banka dhe pagesat","Shpenzimet","TVSH dhe raportet"], url="invall.ca"),
- "ontexi": dict(photo="boom-lift.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
-   tag="For Canadian construction businesses",
-   head="Who's on<br>the clock<br>today?", h1size="70px",
-   items=["Employee clock in / out","Hours in one place","Everything to run your business"], url="canada.infosofttech.ca"),
+ "ontexi": dict(photo="crane-worker.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
+   tag="All-in-one for construction",
+   head="Less<br>juggling.<br>More<br>building.", h1size="70px",
+   items=["One platform for the business","Crew clock in / clock out","Made for Canadian builders"], url="canada.infosofttech.ca"),
  "tapline": dict(photo="copper-tower.jpg",bg="#1B1410",fg="#FBF3E4",accent="#F2A541",tagfg="#1B1410",name="TapLine",
    tag="CA$29/month · CA$290/year",
    head="Built for<br>Canadian<br>breweries.", h1size="76px",
@@ -361,9 +358,9 @@ POSTS = {
    head="Sa fitove<br>sot? Krehu<br>e di.", h1size="74px",
    items=["Të ardhurat sipas ditës","Sipas punëtorit dhe shërbimit","Bakshishet, cash ose kartelë","Komisionet dhe mosparaqitjet"], url="krehu.com"),
  "hyrjet": dict(style="illus",bg="#FFEFE1",fg="#3B2A26",accent="#E8553A",tagfg="#FFFFFF",name="Hyrjet",logo="hyrjet-logo.png",
-   tag="14 ditë falas, pa kartelë",
-   head="Gati në<br>tre hapa.", h1size="80px",
-   items=["1. Krijo pallatin","2. Cakto pagesën","3. Shto pronarët","Pa instalim"], url="hyrjet.com"),
+   tag="Portali i banorit",
+   head="Bilanci i<br>banesës, në<br>telefon.", h1size="74px",
+   items=["Hyrje me kodin e banesës","Borxhi dhe pagesat","Ndaje në Viber ose WhatsApp","14 ditë falas"], url="hyrjet.com"),
 }
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
