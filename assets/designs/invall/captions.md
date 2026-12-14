@@ -11,7 +11,7 @@ Invall e lexon faturën nga fotoja: furnitorin, NUI-në, TVSH-në 8% / 18% dhe a
 #Invall #kontabiliteti #faturat #TVSH #AI #biznesi #Kosova #Prishtina
 
 ## 02-cmimi.png
-Posted:
+Posted: 2026-12-15
 Gjithë kontabiliteti i biznesit, €24.50 në vit. 💚
 Ofertë e kufizuar: -50% (nga €49), me AI të përfshirë. 14 ditë falas, pa kontratë, pa instalim.
 Provoje 👉 invall.ca

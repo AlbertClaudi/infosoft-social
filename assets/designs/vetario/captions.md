@@ -12,7 +12,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #veteriner #klinikaveterinare #kafshet #Kosova #Shqiperi #Prishtina #Tirana
 
 ## 02-oferta-ai.png
-Posted:
+Posted: 2026-12-15
 10 klinikat e para marrin AI FALAS për 1 vit të plotë. 🎁
 Asistenti i stafit, shënimet SOAP me diktim, inventari dhe raporti i pronarit, falas për një vit për 10 klinikat e para.
 Regjistrohuni deri më 10 janar. Oferta vlen me abonim aktiv Vetario Pro.
