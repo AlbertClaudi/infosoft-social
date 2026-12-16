@@ -18,7 +18,7 @@ Provoje 👉 invall.ca
 #Invall #kontabiliteti #oferte #biznesi #TVSH #softwareshqip #Kosova #Prishtina
 
 ## 03-te-gjitha-ne-nje.png
-Posted:
+Posted: 2026-12-17
 Një program. Gjithë biznesi. 🗂️
 Fatura, oferta, projekte, stoku, shpenzime, pagesa, banka, pagat, TVSH & ATK, raporte, e-nënshkrim dhe Agjenti AI.
 ✅ 14 ditë FALAS 👉 invall.ca

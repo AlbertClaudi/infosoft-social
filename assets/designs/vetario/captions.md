@@ -20,7 +20,7 @@ Regjistrohuni 👉 vetario.ca
 #Vetario #VetarioAI #veteriner #klinikaveterinare #oferte #Kosova #Shqiperi #Prishtina
 
 ## 03-asistenti-stafit.png
-Posted:
+Posted: 2026-12-17
 Pyetni në shqip. Merrni përgjigje. 💬
 Asistenti i stafit në Vetario AI ju tregon terminet e sotme, faturat e papaguara dhe çfarë po mbaron në stok. Përgjigjet vetëm nga të dhënat e klinikës suaj.
 Zbuloni Vetario 👉 vetario.ca
