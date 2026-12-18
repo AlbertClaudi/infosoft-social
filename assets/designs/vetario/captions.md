@@ -27,7 +27,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #VetarioAI #veteriner #klinikaveterinare #asistentiAI #Kosova #Shqiperi #Tirana
 
 ## 04-shenimet-soap.png
-Posted:
+Posted: 2026-12-19
 Dikto. AI shkruan. Ti miraton. 🎙️
 Me Vetario AI, shënimet SOAP i diktoni me zë dhe AI i shkruan për ju. Ju vetëm i kontrolloni dhe i miratoni.
 Zbuloni Vetario 👉 vetario.ca

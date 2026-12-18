@@ -25,7 +25,7 @@ Fatura, oferta, projekte, stoku, shpenzime, pagesa, banka, pagat, TVSH & ATK, ra
 #Invall #menaxhimibiznesit #kontabiliteti #faturat #pagat #TVSH #Kosova #Prishtina
 
 ## 04-asistenti-edi.png
-Posted:
+Posted: 2026-12-19
 Deklarata e TVSH-së, gati para se të hapësh EDI. ✅
 Agjenti AI kontrollon librat dhe të përgatit shumat për deklaratën. Ti miraton dhe dorëzon.
 ✅ 14 ditë FALAS 👉 invall.ca
