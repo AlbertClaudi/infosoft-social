@@ -22,46 +22,37 @@ li:before{content:'';width:12px;height:12px;border-radius:50%%;background:%(acce
 ILLUS = {
 "hyrjet": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="hyF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6A27E"/><stop offset="1" stop-color="#EE8A68"/></linearGradient></defs>
-<!-- sun top right -->
-<circle cx="560" cy="84" r="44" fill="#FFE9C2"/><circle cx="560" cy="84" r="29" fill="#FFD481"/>
+<!-- sun top left -->
+<circle cx="66" cy="86" r="44" fill="#FFE9C2"/><circle cx="66" cy="86" r="29" fill="#FFD481"/>
 <ellipse cx="310" cy="596" rx="300" ry="13" fill="#E9CDBA"/>
-<!-- blue neighbour building, right -->
-<g transform="translate(500,270)"><rect x="0" y="0" width="100" height="322" rx="10" fill="#8CA3D6"/>
- <g fill="#E6ECFA"><rect x="58" y="22" width="26" height="28" rx="5"/><rect x="58" y="68" width="26" height="28" rx="5"/><rect x="58" y="114" width="26" height="28" rx="5"/><rect x="58" y="160" width="26" height="28" rx="5"/></g></g>
-<!-- apartment block with the lift shaft in the middle -->
-<g transform="translate(20,116)">
- <rect x="-8" y="0" width="336" height="28" rx="10" fill="#B65A3E"/><rect x="0" y="24" width="320" height="452" rx="12" fill="url(#hyF)"/>
- <rect x="20" y="44" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="20" y="76" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="78" y="44" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="78" y="76" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="200" y="44" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="200" y="76" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="258" y="44" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="258" y="76" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="20" y="110" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="20" y="142" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="78" y="110" width="42" height="40" rx="7" fill="#FFD27A"/><rect x="78" y="142" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="200" y="110" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="200" y="142" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="258" y="110" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="258" y="142" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="20" y="176" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="20" y="208" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="78" y="176" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="78" y="208" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="200" y="176" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="200" y="208" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="258" y="176" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="258" y="208" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="20" y="242" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="20" y="274" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="78" y="242" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="78" y="274" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="200" y="242" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="200" y="274" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="258" y="242" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="258" y="274" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="20" y="308" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="20" y="340" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="78" y="308" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="78" y="340" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="200" y="308" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="200" y="340" width="42" height="8" rx="3" fill="#7BBF6A"/><rect x="258" y="308" width="42" height="40" rx="7" fill="#FFE4A8"/><rect x="258" y="340" width="42" height="8" rx="3" fill="#7BBF6A"/>
- <rect x="130" y="40" width="60" height="436" fill="#D9775A"/>
- <line x1="160" y1="40" x2="160" y2="196" stroke="#5A2F25" stroke-width="4"/>
- <!-- lift cabin stopped between floors, with a warning sign -->
- <rect x="136" y="196" width="48" height="78" rx="5" fill="#F7EEE6"/><line x1="160" y1="202" x2="160" y2="268" stroke="#C9B8AA" stroke-width="3"/>
- <path d="M160 296 l27 46 h-54 z" fill="#FFD481" stroke="#5A2F25" stroke-width="4" stroke-linejoin="round"/><rect x="157.500" y="311" width="5" height="14" rx="2" fill="#5A2F25"/><circle cx="160" cy="333" r="3" fill="#5A2F25"/>
- <!-- lift door on the ground floor -->
- <rect x="134" y="388" width="52" height="86" rx="4" fill="#5A2F25"/><line x1="160" y1="392" x2="160" y2="474" stroke="#7A4536" stroke-width="3"/>
- <!-- garage doors -->
- <g fill="#F3DCCB"><rect x="20" y="396" width="98" height="78" rx="6"/><rect x="202" y="396" width="98" height="78" rx="6"/></g>
- <g stroke="#D9B8A2" stroke-width="3"><path d="M20 416h98M20 436h98M20 456h98M202 416h98M202 436h98M202 456h98"/></g>
+<!-- brown neighbour building, far right -->
+<g transform="translate(556,330)"><rect width="54" height="264" rx="8" fill="#A9765E"/><g fill="#F3DCCB"><rect x="14" y="20" width="26" height="26" rx="5"/><rect x="14" y="62" width="26" height="26" rx="5"/><rect x="14" y="104" width="26" height="26" rx="5"/><rect x="14" y="146" width="26" height="26" rx="5"/></g></g>
+<!-- apartment block, right -->
+<g transform="translate(388,150)">
+ <rect x="-8" y="0" width="186" height="26" rx="10" fill="#B65A3E"/><rect x="0" y="22" width="170" height="422" rx="12" fill="url(#hyF)"/>
+ <rect x="18" y="44" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="18" y="71" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="68" y="44" width="34" height="34" rx="6" fill="#FFD27A"/><rect x="68" y="71" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="118" y="44" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="118" y="71" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="18" y="102" width="34" height="34" rx="6" fill="#FFD27A"/><rect x="18" y="129" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="68" y="102" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="68" y="129" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="118" y="102" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="118" y="129" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="18" y="160" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="18" y="187" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="68" y="160" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="68" y="187" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="118" y="160" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="118" y="187" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="18" y="218" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="18" y="245" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="68" y="218" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="68" y="245" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="118" y="218" width="34" height="34" rx="6" fill="#FFD27A"/><rect x="118" y="245" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="18" y="276" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="18" y="303" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="68" y="276" width="34" height="34" rx="6" fill="#FFD27A"/><rect x="68" y="303" width="34" height="7" rx="3" fill="#7BBF6A"/><rect x="118" y="276" width="34" height="34" rx="6" fill="#FFE4A8"/><rect x="118" y="303" width="34" height="7" rx="3" fill="#7BBF6A"/>
+ <rect x="18" y="352" width="78" height="92" rx="6" fill="#F3DCCB"/><path d="M18 374h78M18 396h78M18 418h78" stroke="#D9B8A2" stroke-width="3"/>
+ <rect x="110" y="352" width="42" height="92" rx="5" fill="#5A2F25"/><circle cx="143" cy="400" r="4" fill="#FFD481"/>
 </g>
-<!-- message mark on the apartment -->
-<g transform="translate(96,208) scale(0.8)"><rect x="0" y="0" width="60" height="42" rx="7" fill="#FFFFFF" stroke="#E8553A" stroke-width="4"/><path d="M5 7 L30 26 L55 7" fill="none" stroke="#E8553A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
-<!-- resident's phone with the chat -->
-<g transform="translate(366,176) rotate(4)">
- <rect x="0" y="0" width="196" height="372" rx="30" fill="#3B2A26"/><rect x="10" y="10" width="176" height="352" rx="22" fill="#FFFFFF"/>
- <path d="M10 64 v-32 a22 22 0 0 1 22 -22 h132 a22 22 0 0 1 22 22 v32 z" fill="#E8553A"/>
- <circle cx="38" cy="38" r="12" fill="#FFFFFF"/><circle cx="34" cy="37" r="2.500" fill="#E8553A"/><circle cx="42" cy="37" r="2.500" fill="#E8553A"/><rect x="60" y="33" width="78" height="10" rx="5" fill="#FFFFFF"/>
- <!-- resident reports the fault, with a wrench -->
- <rect x="46" y="80" width="128" height="98" rx="16" fill="#FFE4A8"/>
- <g transform="translate(110,118) rotate(45)"><rect x="-6" y="-8" width="12" height="46" rx="6" fill="#6B5550"/><path d="M-16 -24 a17 17 0 1 0 32 0 l-8 10 h-16 z" fill="#6B5550"/></g>
- <rect x="62" y="158" width="96" height="8" rx="4" fill="#B98B4E"/>
- <!-- assistant: sent to the administration -->
- <rect x="22" y="192" width="142" height="60" rx="16" fill="#E4F3DF"/><circle cx="48" cy="222" r="15" fill="#7BBF6A"/><path d="M40 222 l6 6 l11 -12" fill="none" stroke="#FFFFFF" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>
- <rect x="74" y="210" width="74" height="8" rx="4" fill="#5E9A50"/><rect x="74" y="226" width="48" height="8" rx="4" fill="#5E9A50" opacity=".6"/>
- <rect x="22" y="310" width="152" height="36" rx="18" fill="#F7EEE6"/><rect x="38" y="324" width="66" height="8" rx="4" fill="#C9B8AA"/><circle cx="156" cy="328" r="14" fill="#E8553A"/><path d="M151 321 l12 7 l-12 7 z" fill="#FFFFFF"/>
+<!-- wall calendar with paid months -->
+<g transform="translate(34,160)">
+ <rect x="6" y="10" width="320" height="322" rx="26" fill="#3B2A26" opacity=".12"/>
+ <rect width="320" height="322" rx="26" fill="#FFFFFF"/>
+ <path d="M0 74 v-48 a26 26 0 0 1 26 -26 h268 a26 26 0 0 1 26 26 v48 z" fill="#E8553A"/>
+ <g fill="#5A2F25"><rect x="66" y="-18" width="16" height="44" rx="8"/><rect x="238" y="-18" width="16" height="44" rx="8"/></g>
+ <rect x="104" y="36" width="112" height="14" rx="7" fill="#FFFFFF"/>
+ <rect x="26" y="96" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M43 126 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="96" y="96" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M113 126 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="166" y="96" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M183 126 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="236" y="96" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M253 126 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="166" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M43 196 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="96" y="166" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M113 196 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="166" y="166" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M183 196 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="236" y="166" width="58" height="58" rx="12" fill="#E4F3DF"/><path d="M253 196 l9 9 l17 -18" fill="none" stroke="#7BBF6A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="236" width="58" height="58" rx="12" fill="#F7EEE6"/><rect x="44" y="261" width="22" height="8" rx="4" fill="#C9B8AA"/><rect x="96" y="236" width="58" height="58" rx="12" fill="#F7EEE6"/><rect x="114" y="261" width="22" height="8" rx="4" fill="#C9B8AA"/><rect x="166" y="236" width="58" height="58" rx="12" fill="#F7EEE6"/><rect x="184" y="261" width="22" height="8" rx="4" fill="#C9B8AA"/><rect x="236" y="236" width="58" height="58" rx="12" fill="#F7EEE6"/><rect x="254" y="261" width="22" height="8" rx="4" fill="#C9B8AA"/>
 </g>
-<!-- message on its way -->
-<path d="M452 150 C430 84 330 48 214 70" fill="none" stroke="#E8553A" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>
-<g transform="translate(322,34) scale(1.25)"><rect x="0" y="0" width="60" height="42" rx="7" fill="#FFFFFF" stroke="#E8553A" stroke-width="4"/><path d="M5 7 L30 26 L55 7" fill="none" stroke="#E8553A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<!-- receipt in front -->
+<g transform="translate(250,408) rotate(6)">
+ <path d="M0 0 h140 v172 l-14 -12 l-14 12 l-14 -12 l-14 12 l-14 -12 l-14 12 l-14 -12 l-14 12 l-14 -12 l-14 12 z" fill="#FFFFFF" stroke="#E9CDBA" stroke-width="3" stroke-linejoin="round"/>
+ <circle cx="36" cy="38" r="20" fill="#FFD481"/><text x="36" y="47" text-anchor="middle" font-family="Inter" font-weight="800" font-size="26" fill="#5A2F25">€</text>
+ <g fill="#C9B8AA"><rect x="68" y="26" width="52" height="8" rx="4"/><rect x="68" y="44" width="34" height="8" rx="4"/><rect x="18" y="78" width="104" height="8" rx="4"/><rect x="18" y="98" width="76" height="8" rx="4"/></g>
+ <rect x="18" y="120" width="104" height="16" rx="8" fill="#7BBF6A"/>
+</g>
+<!-- tree, left -->
+<g transform="translate(84,596)"><rect x="-7" y="-60" width="14" height="60" rx="5" fill="#8A5A44"/><circle cx="0" cy="-74" r="34" fill="#7BBF6A"/><circle cx="-20" cy="-56" r="20" fill="#8FCB7F"/></g>
+<g transform="translate(184,596)"><rect x="-5" y="-34" width="10" height="34" rx="4" fill="#8A5A44"/><circle cx="0" cy="-44" r="22" fill="#8FCB7F"/></g>
 </svg>""",
 "krehu": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <!-- phone with booking slots -->
@@ -301,18 +292,18 @@ ILLUS = {
 }
 
 POSTS = {
- "vetario": dict(design="04-shenimet-soap.png",photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
+ "vetario": dict(design="05-inventari.png",photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
    tag="Për klinikat veterinare",
    head="Më pak letra.<br>Më shumë<br>kujdes.", h1size="70px",
    items=["Pacientët dhe pronarët","Terminet e ditës","Faturat","Raportet"], url="vetario.ca"),
- "invall": dict(design="04-asistenti-edi.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
+ "invall": dict(design="05-pyete-ai.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
    tag="Provoje 14 ditë FALAS",
    head="Pagat, banka,<br>pagesat.<br>Në rregull.", h1size="70px",
    items=["Pagat","Banka dhe pagesat","Shpenzimet","TVSH dhe raportet"], url="invall.ca"),
- "ontexi": dict(photo="helmet-pallets.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
-   tag="Built for construction in Canada",
-   head="Hard hats on.<br>Business<br>in order.", h1size="70px",
-   items=["All-in-one business platform","Crew clock in / clock out","Everything to run your business","For Canadian contractors"], url="canada.infosofttech.ca"),
+ "ontexi": dict(photo="boom-lift.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
+   tag="For Canadian construction businesses",
+   head="Keep the<br>heavy lifting<br>on site.", h1size="70px",
+   items=["Run the business in one place","Employee clock in / clock out","One all-in-one platform","Built for Canada"], url="canada.infosofttech.ca"),
  "tapline": dict(photo="pint-pour.jpg",bg="#1B1410",fg="#FBF3E4",accent="#F2A541",tagfg="#1B1410",name="TapLine",
    tag="For breweries across Canada",
    head="Team, tanks,<br>trucks.<br>One place.", h1size="76px",
@@ -326,9 +317,9 @@ POSTS = {
    head="Ndrysho<br>çmimet me<br>një mesazh.", h1size="74px",
    items=["Shto, zhvendos, anulo termine","Ndrysho çmime dhe shërbime","Kërko raporte me shkrim","AI falas për momentin"], url="krehu.com"),
  "hyrjet": dict(style="illus",bg="#FFEFE1",fg="#3B2A26",accent="#E8553A",tagfg="#FFFFFF",name="Hyrjet",logo="hyrjet-logo.png",
-   tag="Mesazhet e banorëve",
-   head="Ashensori<br>nuk punon?<br>Shkruaje.", h1size="80px",
-   items=["Defekte, ankesa, kërkesa","Asistent AI në shqip, 24/7","Mesazhi shkon te administrata","AI falas për momentin"], url="hyrjet.com"),
+   tag="Pagesat e pallatit",
+   head="Çdo muaj apo<br>çdo vit?<br>Ti zgjedh.", h1size="80px",
+   items=["Pagesa mujore ose 3-mujore","6-mujore ose vjetore","Shumat llogariten vetë","14 ditë falas, pa kartelë"], url="hyrjet.com"),
 }
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
