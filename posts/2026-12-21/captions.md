@@ -1,10 +1,16 @@
 # Instagram captions – 2026-12-21 (Group A)
 
 ## Vetario
-
+Asnjë ilaç i skaduar më në raft. 💊
+Vetario ju tregon çfarë po mbaron, çfarë skadon së shpejti dhe sa të porosisni. Lista e porosisë del gati për miratim.
+Zbuloni Vetario 👉 vetario.ca
+#Vetario #VetarioAI #veteriner #inventari #klinikaveterinare #Kosova #Shqiperi #Tirana
 
 ## Invall
-
+Pyete biznesin si një kolege. 💬
+"Sa TVSH kam për të paguar këtë muaj?" "Kush më ka borxh mbi 30 ditë?" Agjenti AI i Invall të përgjigjet nga të dhënat e biznesit tënd.
+✅ 14 ditë FALAS 👉 invall.ca
+#Invall #AgjentiAI #kontabiliteti #TVSH #biznesi #AI #Kosova #Prishtina
 
 ## Ontexi
 Keep the heavy lifting on site. 🏗️

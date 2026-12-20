@@ -32,7 +32,7 @@ Agjenti AI kontrollon librat dhe të përgatit shumat për deklaratën. Ti mirat
 #Invall #TVSH #EDI #ATK #kontabiliteti #biznesi #Kosova #Prishtina
 
 ## 05-pyete-ai.png
-Posted:
+Posted: 2026-12-21
 Pyete biznesin si një kolege. 💬
 "Sa TVSH kam për të paguar këtë muaj?" "Kush më ka borxh mbi 30 ditë?" Agjenti AI i Invall të përgjigjet nga të dhënat e biznesit tënd.
 ✅ 14 ditë FALAS 👉 invall.ca

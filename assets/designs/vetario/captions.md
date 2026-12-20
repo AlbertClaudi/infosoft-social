@@ -34,7 +34,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #VetarioAI #veteriner #SOAP #klinikaveterinare #Kosova #Shqiperi #Prishtina
 
 ## 05-inventari.png
-Posted:
+Posted: 2026-12-21
 Asnjë ilaç i skaduar më në raft. 💊
 Vetario ju tregon çfarë po mbaron, çfarë skadon së shpejti dhe sa të porosisni. Lista e porosisë del gati për miratim.
 Zbuloni Vetario 👉 vetario.ca
