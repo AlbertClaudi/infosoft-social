@@ -1,6 +1,7 @@
 # Instagram autopost – Infosoft Technology
 
 One Instagram account: **@infosoftechnology** (Buffer org `6b05e12ae2cdcd6d0976d44f`, channel `6b05e1688541f09ecb8f4b86`).
+One Facebook Page: **InfoSoft Technology Inc** (facebook.com/infosofttechnology, Buffer channel `6b29f16801be4a856ca9a903`, connected 2026-12-21).
 
 ## Format (since 2026-11-26)
 Every brand post is a **12-second vertical video (1080x1920) with light background music**, made with tools/make_reel.py
@@ -9,9 +10,11 @@ Every brand post is a **12-second vertical video (1080x1920) with light backgrou
 The same video is published twice:
 - as a **Reel** (instagram type reel, shouldShareToFeed true, caption + hashtags, thumbnailOffset 9000) at 10:00 / 10:05 / 10:10 (/ 10:15 for the 4th brand of group A)
 - as a **Story** (instagram type story, shouldShareToFeed false, no caption) at 10:30 / 10:35 / 10:40 (/ 10:45)
+- as a **Facebook Reel** (since 2026-12-22, Albert): Facebook Page channel, facebook type reel, same caption and video asset, thumbnailOffset 9000, same times as the Instagram Reels (10:00 / 10:05 / 10:10 / 10:15)
+**Buffer limit with Facebook:** group B day = 3 IG Reels + 3 IG Stories + 3 FB Reels = 9. Group A day = 4 IG Reels + 4 FB Reels + only 2 IG Stories (Vetario 10:30, Invall 10:35) = 10. Ontexi and Hyrjet get no Instagram Story on group A days, unless the Buffer plan is upgraded beyond 10 scheduled posts.
 All automated posts carry the Buffer tag **autopost** (id 6b0720ea08b04d1b69799024). Use only that tag to decide the rotation, so manual posts by Albert are ignored.
-Buffer free plan allows 10 scheduled posts at once: one day of group A = 8 (since Hyrjet joined, 2026-12-05), group B = 6 (since Krehu joined, 2026-12-04).
-**Schedule only ONE day ahead (since 2026-12-04):** each run schedules tomorrow only, after today's posts have gone out. If tomorrow already has autopost posts, do nothing. Never schedule two days at once (8 + 6 = 14 > 10).
+Buffer free plan allows 10 scheduled posts at once: one day of group A = 10, group B = 9 (with Facebook Reels since 2026-12-22; see above).
+**Schedule only ONE day ahead (since 2026-12-04):** each run schedules tomorrow only, after today's posts have gone out. If tomorrow already has autopost posts, do nothing. Never schedule two days at once.
 
 ## Rotation
 Two groups, alternating days, at 10:00 America/Vancouver (5 min apart):
