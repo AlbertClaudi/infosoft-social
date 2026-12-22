@@ -39,7 +39,7 @@ Pyete biznesin si një kolege. 💬
 #Invall #AgjentiAI #kontabiliteti #TVSH #biznesi #AI #Kosova #Prishtina
 
 ## 06-para-pas.png
-Posted:
+Posted: 2026-12-23
 Fundi i muajit, pa stres. 😌
 Para: fatura në letër e Excel, orë të tëra për librat, gabime në TVSH. Me Invall: fatura me foto që AI i lexon, librat plotësohen vetë, kontrolle para EDI-së dhe kontabilisti sheh gjithçka online.
 ✅ 14 ditë FALAS 👉 invall.ca

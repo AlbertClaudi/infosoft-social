@@ -41,7 +41,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #VetarioAI #veteriner #inventari #klinikaveterinare #Kosova #Shqiperi #Tirana
 
 ## 06-faturat.png
-Posted:
+Posted: 2026-12-23
 Kush ju ka borxh? Një klik. 🧾
 Faturat, pagesat dhe borxhet e çdo pronari, të qarta, në EUR ose në Lekë.
 Zbuloni Vetario 👉 vetario.ca
