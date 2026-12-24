@@ -46,7 +46,7 @@ Para: fatura në letër e Excel, orë të tëra për librat, gabime në TVSH. Me
 #Invall #kontabiliteti #TVSH #EDI #biznesi #faturat #Kosova #Prishtina
 
 ## 07-per-kontabilistet.png
-Posted:
+Posted: 2026-12-25
 Kontabilist? Të gjithë klientët në një panel. 📁
 Kalon nga një kompani në tjetrën me një klik dhe e sheh statusin e secilës.
 ✅ 14 ditë FALAS 👉 invall.ca

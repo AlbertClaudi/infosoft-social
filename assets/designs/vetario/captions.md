@@ -48,7 +48,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #veteriner #faturat #klinikaveterinare #kafshet #Kosova #Shqiperi #Prishtina
 
 ## 07-raporti.png
-Posted:
+Posted: 2026-12-25
 Si shkoi muaji? Raporti është gati. 📊
 Vizitat, arkëtimet, borxhet dhe shërbimet më të kërkuara, me një përmbledhje nga Vetario AI.
 Zbuloni Vetario 👉 vetario.ca
