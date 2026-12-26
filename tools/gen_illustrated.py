@@ -50,22 +50,34 @@ ILLUS = {
 </g>
 <!-- tree -->
 <g transform="translate(150,430)"><rect x="-6" y="40" width="12" height="124" rx="5" fill="#8A5A44"/><circle cx="0" cy="20" r="46" fill="#7BBF6A"/><circle cx="-26" cy="48" r="30" fill="#6AAE5A"/><circle cx="26" cy="46" r="30" fill="#8CCB7A"/></g>
-<!-- currency coins -->
-<g font-family="Inter,Arial,sans-serif" font-weight="800" text-anchor="middle">
- <g transform="translate(90,250)"><circle r="46" fill="#3B2A26" opacity=".12" cx="4" cy="6"/><circle r="46" fill="#FFD481"/><circle r="36" fill="none" stroke="#E8A93E" stroke-width="4"/><text y="15" font-size="42" fill="#8A5A1E">€</text></g>
- <g transform="translate(130,360)"><circle r="38" fill="#3B2A26" opacity=".12" cx="4" cy="6"/><circle r="38" fill="#FFFFFF"/><circle r="29" fill="none" stroke="#E8553A" stroke-width="4"/><text y="13" font-size="34" fill="#E8553A">L</text></g>
- <g transform="translate(500,110)"><circle r="44" fill="#3B2A26" opacity=".12" cx="4" cy="6"/><circle r="44" fill="#8CA3D6"/><circle r="34" fill="none" stroke="#FFFFFF" stroke-width="4"/><text y="10" font-size="26" fill="#FFFFFF">ден</text></g>
- <g transform="translate(560,230)"><circle r="34" fill="#3B2A26" opacity=".12" cx="4" cy="6"/><circle r="34" fill="#7BBF6A"/><circle r="26" fill="none" stroke="#FFFFFF" stroke-width="4"/><text y="12" font-size="32" fill="#FFFFFF">$</text></g>
+<!-- bank building, top right -->
+<g transform="translate(440,60)">
+ <path d="M0 50 L75 10 L150 50 Z" fill="#8CA3D6"/><rect x="0" y="50" width="150" height="12" fill="#6F88C2"/>
+ <g fill="#FFFFFF"><rect x="14" y="68" width="16" height="70" rx="3"/><rect x="50" y="68" width="16" height="70" rx="3"/><rect x="84" y="68" width="16" height="70" rx="3"/><rect x="120" y="68" width="16" height="70" rx="3"/></g>
+ <rect x="-6" y="138" width="162" height="14" rx="4" fill="#6F88C2"/>
+ <text x="75" y="44" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">€</text>
 </g>
-<!-- settings card: VAT toggle -->
-<g transform="translate(400,440) rotate(-4)">
- <rect x="5" y="7" width="170" height="74" rx="18" fill="#3B2A26" opacity=".12"/>
- <rect width="170" height="74" rx="18" fill="#FFFFFF"/>
- <text x="22" y="47" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="26" fill="#3B2A26">TVSH</text>
- <rect x="100" y="22" width="52" height="30" rx="15" fill="#E9CDBA"/><circle cx="117" cy="37" r="12" fill="#FFFFFF" stroke="#C9B8AA" stroke-width="2"/>
+<!-- phone photographing a payment slip, left -->
+<g transform="translate(40,190) rotate(-8)">
+ <rect x="6" y="8" width="130" height="230" rx="22" fill="#3B2A26" opacity=".14"/>
+ <rect width="130" height="230" rx="22" fill="#3B2A26"/>
+ <rect x="9" y="26" width="112" height="180" rx="10" fill="#FFF8EE"/>
+ <rect x="48" y="11" width="34" height="6" rx="3" fill="#6B5650"/>
+ <g transform="translate(24,44)"><rect width="82" height="112" rx="6" fill="#FFFFFF" stroke="#E9CDBA" stroke-width="3"/>
+  <g fill="#E9CDBA"><rect x="10" y="14" width="50" height="7" rx="3"/><rect x="10" y="32" width="62" height="6" rx="3"/><rect x="10" y="46" width="40" height="6" rx="3"/><rect x="10" y="60" width="56" height="6" rx="3"/></g>
+  <rect x="10" y="82" width="62" height="16" rx="5" fill="#E8553A"/></g>
+ <circle cx="65" cy="182" r="14" fill="#E8553A"/><circle cx="65" cy="182" r="7" fill="#FFFFFF"/>
 </g>
-<!-- gear -->
-<g transform="translate(470,370)"><circle r="26" fill="#3B2A26"/><g fill="#3B2A26"><rect x="-7" y="-36" width="14" height="16" rx="3"/><rect x="-7" y="20" width="14" height="16" rx="3"/><rect x="-36" y="-7" width="16" height="14" rx="3"/><rect x="20" y="-7" width="16" height="14" rx="3"/></g><circle r="10" fill="#FFEFE1"/></g>
+<!-- confirmed slip card, bottom right -->
+<g transform="translate(392,432) rotate(4)">
+ <rect x="5" y="7" width="186" height="96" rx="18" fill="#3B2A26" opacity=".12"/>
+ <rect width="186" height="96" rx="18" fill="#FFFFFF"/>
+ <circle cx="40" cy="48" r="24" fill="#7BBF6A"/><path d="M28 48 l9 9 l16 -18" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <g fill="#E9CDBA"><rect x="78" y="28" width="86" height="10" rx="5"/><rect x="78" y="46" width="64" height="8" rx="4"/></g>
+ <rect x="78" y="62" width="74" height="12" rx="6" fill="#7BBF6A"/>
+</g>
+<!-- paper plane: slip sent -->
+<g transform="translate(180,120) rotate(-15)"><path d="M0 20 L60 0 L40 50 L30 30 Z" fill="#FFFFFF" stroke="#E8553A" stroke-width="3" stroke-linejoin="round"/><path d="M30 30 L60 0" stroke="#E8553A" stroke-width="3"/></g>
 </svg>""",
 "krehu": """<svg viewBox="0 0 620 620" xmlns="http://www.w3.org/2000/svg">
 <!-- phone with booking slots -->
@@ -305,18 +317,18 @@ ILLUS = {
 }
 
 POSTS = {
- "vetario": dict(design="07-raporti.png",photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
+ "vetario": dict(design="09-pyetje-ndjekesit.png",photo="kitten.jpg",bg="#0E2A2F",fg="#F4F8F7",accent="#3DD6B5",tagfg="#0E2A2F",name="Vetario",
    tag="Për klinikat veterinare",
    head="Më pak letra.<br>Më shumë<br>kujdes.", h1size="70px",
    items=["Pacientët dhe pronarët","Terminet e ditës","Faturat","Raportet"], url="vetario.ca"),
- "invall": dict(design="07-per-kontabilistet.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
+ "invall": dict(design="08-oferta-nenshkrim.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
    tag="Provoje 14 ditë FALAS",
    head="Pagat, banka,<br>pagesat.<br>Në rregull.", h1size="70px",
    items=["Pagat","Banka dhe pagesat","Shpenzimet","TVSH dhe raportet"], url="invall.ca"),
- "ontexi": dict(photo="crane-worker.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
-   tag="All-in-one for construction",
-   head="From the site<br>to the office.<br>One platform.", h1size="66px",
-   items=["Crew clocks in on the job","Hours tracked for every worker","The office runs from the same place","Built for Canada"], url="canada.infosofttech.ca"),
+ "ontexi": dict(photo="site-skyline.jpg",bg="#1F2933",fg="#F7F7F2",accent="#FFC233",tagfg="#1F2933",name="Ontexi",
+   tag="Construction business management",
+   head="Made for<br>Canadian<br>contractors.", h1size="72px",
+   items=["One all-in-one platform","Crew clock in / clock out","Everything to run the business","Built for Canada"], url="canada.infosofttech.ca"),
  "tapline": dict(photo="amber-pour.jpg",bg="#1B1410",fg="#FBF3E4",accent="#F2A541",tagfg="#1B1410",name="TapLine",
    tag="Made for breweries in Canada",
    head="Monthly or<br>yearly. Your<br>brewery, your call.", h1size="68px",
@@ -330,9 +342,9 @@ POSTS = {
    head="Klienti<br>anulon vetë.", h1size="82px",
    items=["Linku i anulimit në email","Kujtesë 24 orë para","Anulimet dhe mungesat në raport","Termini mund të riplanifikohet"], url="krehu.com"),
  "hyrjet": dict(style="illus",bg="#FFEFE1",fg="#3B2A26",accent="#E8553A",tagfg="#FFFFFF",name="Hyrjet",logo="hyrjet-logo.png",
-   tag="Monedha që përdor pallati",
-   head="Euro, lek<br>apo denar?", h1size="84px",
-   items=["Euro, lek, denar ose dollar","Ndryshohet te Cilësimet","TVSH opsionale, jo për OJQ","14 ditë falas, pa kartelë"], url="hyrjet.com"),
+   tag="Fletëpagesat me asistentin AI",
+   head="Fletëpagesa?<br>Një foto<br>mjafton.", h1size="78px",
+   items=["Banori paguan në bankë","Dërgon foton ose PDF-në","AI e ul borxhin menjëherë","Administratori e konfirmon"], url="hyrjet.com"),
 }
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

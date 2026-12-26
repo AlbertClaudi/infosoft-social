@@ -55,7 +55,7 @@ Zbuloni Vetario 👉 vetario.ca
 #Vetario #VetarioAI #veteriner #raportet #klinikaveterinare #Kosova #Shqiperi #Tirana
 
 ## 09-pyetje-ndjekesit.png
-Posted:
+Posted: 2026-12-27
 Pyetje për veterinerët: sa orë në javë humbni me fletore, Excel dhe telefonata? 🤔
 A) Më pak se 2 orë
 B) 2 deri në 5 orë

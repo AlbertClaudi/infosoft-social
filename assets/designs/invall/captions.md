@@ -53,7 +53,7 @@ Kalon nga një kompani në tjetrën me një klik dhe e sheh statusin e secilës.
 #Invall #kontabilist #kontabiliteti #TVSH #zyrekontabiliteti #biznesi #Kosova #Prishtina
 
 ## 08-oferta-nenshkrim.png
-Posted:
+Posted: 2026-12-27
 Dërgo ofertën. Klienti e nënshkruan me email. ✍️
 Pa printim, pa skanim. Oferta e pranuar bëhet faturë me një klik.
 ✅ 14 ditë FALAS 👉 invall.ca
