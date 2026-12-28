@@ -60,7 +60,7 @@ Pa printim, pa skanim. Oferta e pranuar bëhet faturë me një klik.
 #Invall #ofertat #enenshkrim #faturat #biznesi #kontabiliteti #Kosova #Prishtina
 
 ## 09-pagat.png
-Posted:
+Posted: 2026-12-29
 Pagat e muajit në pak minuta. 💶
 Trusti dhe tatimi në paga llogariten automatikisht, fletëpagesat shkojnë me email dhe gjithçka është gati për WM/CM.
 ✅ 14 ditë FALAS 👉 invall.ca

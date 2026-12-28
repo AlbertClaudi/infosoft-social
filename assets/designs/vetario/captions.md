@@ -65,7 +65,7 @@ Vetario 👉 vetario.ca
 #Vetario #veteriner #klinikaveterinare #veterinerët #kafshet #Kosova #Shqiperi #Prishtina
 
 ## 10-kartela-pacientit.png
-Posted:
+Posted: 2026-12-29
 E gjithë historia e pacientit, në një vend. 🐶
 Kërkoni me emër, telefon ose mikroçip dhe shihni vaksinat, kontrollet, shënimet SOAP dhe faturat e çdo kafshe.
 Zbuloni Vetario 👉 vetario.ca
