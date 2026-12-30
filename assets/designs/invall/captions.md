@@ -67,7 +67,7 @@ Trusti dhe tatimi në paga llogariten automatikisht, fletëpagesat shkojnë me e
 #Invall #pagat #trusti #tatimi #kontabiliteti #biznesi #Kosova #Prishtina
 
 ## 10-provo-falas.png
-Posted:
+Posted: 2026-12-31
 Provoje 14 ditë falas. 🚀
 Kontabilitet me AI për Kosovën. Pa kontratë, pa instalim, në shqip.
 1. Regjistrohu në invall.ca
