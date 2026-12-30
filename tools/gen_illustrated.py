@@ -334,7 +334,7 @@ POSTS = {
    tag="Faturat në € ose lekë",
    head="Çdo pronar.<br>Çdo pagesë.<br>Çdo borxh.", h1size="70px",
    items=["Faturat e çdo pronari","Pagesat dhe borxhet","Në euro ose lekë","Raportet me përmbledhje AI"], url="vetario.ca"),
- "invall": dict(design="10-provo-falas.png",design_colors=dict(bg="#0A3329",fg="#FFFFFF",accent="#4FE0B5",tagfg="#0A3329"),photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
+ "invall": dict(photo="calculator-receipts.jpg",bg="#F5F3EE",fg="#14213D",accent="#FCA311",tagfg="#14213D",name="Invall",
    tag="Provoje 14 ditë FALAS",
    head="Pagat, banka,<br>pagesat.<br>Në rregull.", h1size="70px",
    items=["Pagat","Banka dhe pagesat","Shpenzimet","TVSH dhe raportet"], url="invall.ca"),
