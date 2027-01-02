@@ -1,19 +1,19 @@
 ---
 title: "How to Set Up a Simple Approval Process for Your Social Media Posts"
-description: "A step-by-step guide for small businesses: who writes, who reviews and who approves Facebook and Instagram posts, so mistakes never go live."
+description: "A step-by-step guide for business owners: who writes, who reviews and who approves Facebook and Instagram posts, so mistakes never go live."
 slug: social-media-approval-process-small-business
 lang: en
-brand: Elirin
+brand: elirin
 site: https://elirin.ca
 date: 2026-12-22
-keywords: [social media approval process, content review workflow, social media mistakes, approving facebook and instagram posts, small business social media team]
+keywords: [social media approval process, content review workflow, social media mistakes, approving facebook and instagram posts, business social media team]
 ---
 
 # How to Set Up a Simple Approval Process for Your Social Media Posts
 
 A wrong price in a caption. A sale announced for the wrong date. A photo of a product you stopped selling months ago. Most social media mistakes are not disasters, but they confuse customers, create extra work and make a business look careless.
 
-Big companies prevent this with formal review processes. Small businesses can do the same with something much lighter: a short, clear approval routine that takes minutes, not days. Here is how to set one up for Facebook and Instagram.
+Big companies prevent this with formal review processes. Any business can do the same with something much lighter: a short, clear approval routine that takes minutes, not days. Here is how to set one up for Facebook and Instagram.
 
 ## 1. Decide who does what
 
@@ -23,7 +23,7 @@ Even if only two people are involved, name the roles.
 - **Reviewer:** checks facts, spelling, links and tone.
 - **Approver:** gives the final yes. Often the owner or manager.
 
-In a very small business, the reviewer and approver can be the same person. What matters is that the person who wrote the post is not the only one who sees it before it goes live.
+If only one or two people are involved, the reviewer and approver can be the same person. What matters is that the person who wrote the post is not the only one who sees it before it goes live.
 
 ## 2. Agree on what needs approval
 
@@ -88,8 +88,8 @@ Fix it fast, be honest, and add the cause to your checklist so it does not happe
 
 If approvals keep slowing things down, simplify. If mistakes keep getting through, add a check. The goal is a process people actually follow.
 
-## Plan, review and publish with Elirin
+## Plan, review and publish with EliRin
 
-Elirin is an AI marketing platform that helps businesses plan, create, review and publish social media marketing on Facebook and Instagram. Its workflow follows the same steps as a good approval process: Business → Campaign → Content → Review → Publication → Results. The AI Marketing Agent and Creative Studio help prepare content, Brand Brain keeps your brand voice and details consistent, the Approval Center is where posts are reviewed before they go out, and the Social Calendar and Analytics show what is scheduled and how it performed.
+EliRin is an AI marketing platform that keeps the whole routine in one place. It helps you create posts, product photos and Reels for Facebook and Instagram, and Brand Brain keeps your business details and brand voice consistent. You check every post before it goes out, then publish it or schedule it on the calendar. Content created with AI can be labelled as AI, so your followers always know.
 
-Learn more at **[elirin.ca](https://elirin.ca)**.
+**[Start at elirin.ca →](https://elirin.ca)**

@@ -1,17 +1,17 @@
 ---
 title: "How to Turn One Idea Into a Week of Facebook and Instagram Posts"
-description: "A simple content repurposing method for small businesses: take one idea and turn it into a week of Facebook and Instagram posts, stories and captions."
+description: "A simple content repurposing method for business owners: take one idea and turn it into a week of Facebook and Instagram posts, stories and captions."
 slug: turn-one-idea-into-a-week-of-social-media-posts
 lang: en
-brand: Elirin
+brand: elirin
 site: https://elirin.ca
 date: 2026-12-29
-keywords: [content repurposing, social media post ideas, reuse content on instagram, facebook post ideas for small business, how to post consistently]
+keywords: [content repurposing, social media post ideas, reuse content on instagram, facebook post ideas for business, how to post consistently]
 ---
 
 # How to Turn One Idea Into a Week of Facebook and Instagram Posts
 
-The hardest part of social media for most small businesses is not posting. It is coming up with something new to say, again and again. So the page goes quiet for two weeks, then gets three posts in one day, then goes quiet again.
+The hardest part of social media for most businesses is not posting. It is coming up with something new to say, again and again. So the page goes quiet for two weeks, then gets three posts in one day, then goes quiet again.
 
 There is a simpler way: stop looking for a new idea every day. Take one good idea and turn it into a whole week of posts. Your followers do not see everything you post, and people need to hear a message more than once before they act on it. Repurposing is not lazy. It is how consistent brands are built.
 
@@ -76,10 +76,8 @@ Prepare everything in one sitting, review it with a fresh eye, and schedule it s
 
 At the end of the week, look at which angle got the most comments, saves, shares and messages. That angle tells you what your audience wants more of. Next week, start from a new core idea, or reuse the best angle in a new format.
 
-## Plan, create and publish with Elirin
+## Create and publish the week with EliRin
 
-Elirin is an AI marketing platform that helps businesses plan, create, review and publish social media marketing on Facebook and Instagram. Its AI Marketing Agent works from your Brand Brain, the place where your business's brand voice and details live, so every post sounds like you. Ideas become campaigns and content in Creative Studio, go through review in the Approval Center, appear on the Social Calendar and come back as results you can learn from.
+EliRin is an AI marketing platform that helps you turn one idea into a week of content. Describe your business once in Brand Brain, then create posts, product photos, Reels and short videos with AI. Schedule them on the calendar, and EliRin publishes them to Facebook and Instagram for you.
 
-The workflow is simple: Business → Campaign → Content → Review → Publication → Results.
-
-Discover Elirin at **[elirin.ca](https://elirin.ca)**.
+**[Start at elirin.ca →](https://elirin.ca)**

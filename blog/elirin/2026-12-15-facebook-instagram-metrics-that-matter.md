@@ -1,15 +1,15 @@
 ---
-title: "Facebook and Instagram Metrics That Actually Matter for a Small Business"
+title: "Facebook and Instagram Metrics That Actually Matter for Your Business"
 description: "Stop chasing likes. Learn which Facebook and Instagram numbers to check each month, what they mean and how to act on them."
 slug: facebook-instagram-metrics-that-matter
 lang: en
-brand: Elirin
+brand: elirin
 site: https://elirin.ca
 date: 2026-12-15
-keywords: [social media metrics, facebook and instagram analytics, instagram insights small business, engagement rate, monthly social media report]
+keywords: [social media metrics, facebook and instagram analytics, instagram insights for business, engagement rate, monthly social media report]
 ---
 
-# Facebook and Instagram Metrics That Actually Matter for a Small Business
+# Facebook and Instagram Metrics That Actually Matter for Your Business
 
 You post for a month, open the statistics page and find dozens of numbers. Some are up, some are down, and none of them says whether the work was worth it. So you look at the likes, shrug and close the page.
 
@@ -94,8 +94,10 @@ Small accounts have small numbers, so one lucky post can distort the picture. Wa
 - Customers asked how they found you
 - One thing to repeat, one to stop, one to test
 
-## See results and plan the next step with Elirin
+## See results and plan the next step with EliRin
 
-Numbers help most when they lead straight into your next campaign. **Elirin** is an AI marketing platform for businesses that use Facebook and Instagram. Its AI Marketing Agent helps you plan, create, review and publish, following one clear path from campaign and content to review, publication and results. Analytics sits alongside your campaigns and Social Calendar, so what you learn this month can shape what you post next.
+Numbers help most when they lead straight into your next post. EliRin is an AI marketing platform that helps you create posts, photos and Reels, publish them to Facebook and Instagram, and see the results in the same place. What you learn this month can shape what you create next.
 
-👉 **[Discover Elirin at elirin.ca](https://elirin.ca)**
+There is also a newer question worth asking: when someone asks ChatGPT, Gemini or Claude for a business like yours, do you appear in the answer? EliRin's AI Visibility check shows you.
+
+**[Start at elirin.ca →](https://elirin.ca)**

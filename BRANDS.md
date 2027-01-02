@@ -153,15 +153,23 @@ Each brand therefore posts every 2 days.
 - 02 Welcome every guest ("Better guest relationships for barbershops, hospitality venues and wineries"): Barberos (barbershop bookings, live walk-in queue, loyalty, gift cards), Barberos Chile (barberías in Chile), Krehu (barbers and beauty salons in Kosovo and Albania), TapLine, Winery Suite
 - 03 Make the work visible ("Digital experiences and media that help businesses communicate with clarity"): VideoEdit (guided path from uploaded footage to a polished video), PlayOnRadio (scheduling and broadcasting for professional radio stations, playonradio.com)
 - Services (site footer and menu): custom software, web, mobile, video, business platforms; "Custom work", "How we work", "Start a project"
-- Site: infosofttech.ca. Articles are for business owners in general: practical tech advice (choosing software, going digital, custom vs ready-made, websites, video). No customer names, numbers, prices or claims beyond these lines. Product facts for Vetario, Invall, Ontexi, TapLine, Winery Suite, Krehu, Hyrjet, Elirin come from their own sections above.
+- Site: infosofttech.ca. Articles are for business owners in general: practical tech advice (choosing software, going digital, custom vs ready-made, websites, video). No customer names, numbers, prices or claims beyond these lines. Product facts for Vetario, Invall, Ontexi, TapLine, Winery Suite, Krehu, Hyrjet, EliRin come from their own sections above.
 
-### Elirin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for Elirin)
-- AI marketing platform for businesses (an AI Marketing Agent that helps plan, create, review and publish social media marketing)
-- Works with Facebook and Instagram
-- Areas in the app: AI Marketing Agent, Campaigns, Creative Studio, Social Calendar, Approval Center, Analytics/Results, Brand Brain (the business's brand voice and details), Industry Brain, Client Workspaces, Credits, AI Spend Guard
-- Workflow: Business → Campaign → Content → Review → Publication → Results
-- Site: elirin.ca
-- No prices, no free-trial claims, and do not claim TikTok, LinkedIn, X or video-editor support (not launched yet)
+### EliRin – English – BLOG ONLY (not part of the Instagram rotation; never make Instagram posts for EliRin)
+(Updated 2027-01-01, approved by Albert. EliRin is live since January 1, 2027.)
+- Name: always written "EliRin" (capital E and R). Folder, `brand:` and file names stay lowercase `elirin`.
+- NEVER write "small business" or "small businesses". Write "business owners", "every business" or "your business".
+- AI marketing platform for business owners and marketing agencies, from InfoSoft Technology Inc. in Kelowna, BC
+- What it does: creates social posts, product photos, Reels and short videos with AI, and publishes or schedules them to Facebook and Instagram
+- Brand Brain: the business describes itself once (brand voice, offer, customers), and the content starts from it. Industry Brain: knowledge for the type of business
+- AI Visibility: checks how ChatGPT, Gemini and Claude answer when people ask about businesses like the customer's, and shows whether it is mentioned. Never promise that EliRin makes AI recommend a business
+- Calendar (scheduling), Results (what worked), Credits. Agencies can manage several client businesses
+- "Canadian-owned" is allowed; never "Made in Canada"
+- AI-generated content is labelled as AI
+- Site: elirin.ca. Call to action: "Start at elirin.ca"
+- No prices, offers or credit numbers, no "free", "free trial" or "start free" (EliRin has no free plan). No customer names, numbers or results
+- Do not claim TikTok, Google Business, LinkedIn, YouTube or X publishing (not launched yet)
+- Do not use internal words such as AI Spend Guard, Approval Center, Client Workspaces or Creative Studio
 
 ## Rules for Krehu and Hyrjet posts (Albert, 2026-12-07)
 - Language: Albanian. Tone: simple, friendly, few emoji, short sentences.

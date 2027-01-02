@@ -1,17 +1,17 @@
 ---
-title: "How to Plan a Month of Social Media Posts for Your Small Business (Without the Stress)"
-description: "A simple, step-by-step way to plan a month of Facebook and Instagram posts for your small business, from goals and themes to a calendar you can keep."
+title: "How to Plan a Month of Social Media Posts for Your Business (Without the Stress)"
+description: "A simple, step-by-step way to plan a month of Facebook and Instagram posts for your business, from goals and themes to a calendar you can keep."
 slug: plan-a-month-of-social-media-posts-small-business
 lang: en
 brand: elirin
 site: https://elirin.ca
 date: 2026-11-27
-keywords: [social media content calendar, small business social media plan, facebook and instagram posting plan, monthly content plan, social media marketing tips]
+keywords: [social media content calendar, business social media plan, facebook and instagram posting plan, monthly content plan, social media marketing tips]
 ---
 
-# How to Plan a Month of Social Media Posts for Your Small Business (Without the Stress)
+# How to Plan a Month of Social Media Posts for Your Business (Without the Stress)
 
-Most small business owners know they should post on Facebook and Instagram regularly. The hard part is not the posting itself. It is deciding *what* to post, every few days, while also running the business. The result is usually a burst of posts, then weeks of silence.
+Most business owners know they should post on Facebook and Instagram regularly. The hard part is not the posting itself. It is deciding *what* to post, every few days, while also running the business. The result is usually a burst of posts, then weeks of silence.
 
 A monthly content plan fixes that. You make the big decisions once, in one sitting, and the rest of the month becomes simple execution. Here is a practical way to do it.
 
@@ -28,7 +28,7 @@ One clear goal keeps your posts focused. If every post tries to do everything, n
 
 ## 2. Choose three or four content themes
 
-Themes are the recurring "types" of post you rotate through. They stop you from staring at a blank screen. A good mix for most small businesses:
+Themes are the recurring "types" of post you rotate through. They stop you from staring at a blank screen. A good mix for most businesses:
 
 - **Helpful tips:** short advice related to what you sell (how to choose, how to care for, common mistakes).
 - **Behind the scenes:** your team, your workspace, how things are made or prepared.
@@ -88,8 +88,10 @@ Schedule your posts ahead of time so they go out even on your busiest days. At t
 
 Over a few months, your plan gets sharper because it is based on what *your* audience actually responds to.
 
-## How Elirin can help
+## How EliRin can help
 
-If planning, writing and scheduling still feels like too much, Elirin is an AI marketing platform built for exactly this workflow. You tell it about your business once, through its Brand Brain, and its AI Marketing Agent helps you go from campaign idea to content, review, publication and results for Facebook and Instagram. A social calendar keeps the month visible, and an approval step means nothing goes out until you are happy with it.
+If planning, writing and scheduling still feels like too much, EliRin is an AI marketing platform built for exactly this. You describe your business once in Brand Brain. Then EliRin helps you create posts, product photos, Reels and short videos with AI, and publishes them to Facebook and Instagram. Schedule the month on the calendar, and nothing goes out until you are happy with it.
 
-**[See how Elirin works at elirin.ca →](https://elirin.ca)**
+EliRin can also check how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, so you can see whether you are mentioned.
+
+**[Start at elirin.ca →](https://elirin.ca)**

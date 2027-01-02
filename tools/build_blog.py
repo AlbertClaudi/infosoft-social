@@ -29,9 +29,9 @@ BRANDS = {
  "infosoft": dict(host="blog.infosofttech.ca", name="InfoSoft Technology", site="https://infosofttech.ca", lang="en",
                 bg="#FFFDF8", fg="#102019", accent="#087A50", blog="InfoSoft Technology Blog",
                 tagline="Practical technology for businesses ready to work smarter", cta="Visit infosofttech.ca", more="Read more"),
- "elirin": dict(host="blog.elirin.ca", name="Elirin", site="https://elirin.ca", lang="en",
-                bg="#14122B", fg="#F5F3FF", accent="#A78BFA", blog="Elirin Blog",
-                tagline="Practical social media marketing for small businesses", cta="Visit elirin.ca", more="Read more"),
+ "elirin": dict(host="blog.elirin.ca", name="EliRin", site="https://elirin.ca", lang="en",
+                bg="#14122B", fg="#F5F3FF", accent="#A78BFA", blog="EliRin Blog",
+                tagline="Practical marketing ideas for every business, on social media and in AI answers", cta="Visit elirin.ca", more="Read more"),
 }
 
 CSS = """*{box-sizing:border-box;margin:0;padding:0}

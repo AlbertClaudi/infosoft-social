@@ -1,17 +1,17 @@
 ---
-title: "Holiday Social Media Checklist for Small Businesses on Facebook and Instagram"
+title: "Holiday Social Media Checklist for Your Business on Facebook and Instagram"
 description: "The holidays are busy online and offline. Use this practical checklist to plan, create and publish holiday posts on Facebook and Instagram without the rush."
 slug: holiday-social-media-checklist-facebook-instagram
 lang: en
-brand: Elirin
+brand: elirin
 site: https://elirin.ca
 date: 2026-12-01
-keywords: [holiday social media marketing, christmas social media posts, small business holiday marketing, facebook and instagram holiday campaign, december content ideas]
+keywords: [holiday social media marketing, christmas social media posts, holiday marketing for business owners, facebook and instagram holiday campaign, december content ideas]
 ---
 
-# Holiday Social Media Checklist for Small Businesses on Facebook and Instagram
+# Holiday Social Media Checklist for Your Business on Facebook and Instagram
 
-December is one of the busiest months of the year for small businesses. Customers are shopping for gifts, booking appointments before the break and looking for places to celebrate. At the same time, you're busier than ever serving them, and social media is often the first thing that gets pushed aside.
+December is one of the busiest months of the year for many businesses. Customers are shopping for gifts, booking appointments before the break and looking for places to celebrate. At the same time, you're busier than ever serving them, and social media is often the first thing that gets pushed aside.
 
 The trick is to treat the holidays as a short campaign with a clear plan instead of a series of last-minute posts. This checklist will help you get organised for Facebook and Instagram in an afternoon.
 
@@ -103,8 +103,8 @@ Write down a few notes now, and next year's holiday plan will be half done.
 - Daily time to reply to comments and messages
 - A short review in January
 
-## Let Elirin help with your holiday campaign
+## Let EliRin help with your holiday campaign
 
-If the holiday rush leaves no time for social media, Elirin is an AI marketing platform that helps businesses plan, create, review and publish their marketing on Facebook and Instagram. You set up your business once in Brand Brain, plan the season in Campaigns, create posts with the AI Marketing Agent and Creative Studio, and see everything on the Social Calendar. The Approval Center means nothing goes live until you're happy with it, and Results show you what worked.
+If the holiday rush leaves no time for social media, EliRin is an AI marketing platform that helps you create posts, product photos and Reels, and publish them to Facebook and Instagram. You set up your business once in Brand Brain, create everything in one sitting, and schedule it on the calendar before the busy weeks begin. Nothing goes live until you are happy with it, and the results show you what worked.
 
-**[See how Elirin works at elirin.ca →](https://elirin.ca)**
+**[Start at elirin.ca →](https://elirin.ca)**

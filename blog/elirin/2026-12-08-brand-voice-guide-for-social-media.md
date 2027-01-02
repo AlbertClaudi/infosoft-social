@@ -1,17 +1,17 @@
 ---
 title: "How to Write a Simple Brand Voice Guide for Your Social Media Posts"
-description: "A consistent voice makes your Facebook and Instagram posts recognizable. Here is how a small business can write a one-page brand voice guide."
+description: "A consistent voice makes your Facebook and Instagram posts recognizable. Here is how any business can write a one-page brand voice guide."
 slug: brand-voice-guide-for-social-media
 lang: en
-brand: Elirin
+brand: elirin
 site: https://elirin.ca
 date: 2026-12-08
-keywords: [brand voice guide, social media tone of voice, small business brand voice, consistent social media posts, writing captions for facebook and instagram]
+keywords: [brand voice guide, social media tone of voice, business brand voice, consistent social media posts, writing captions for facebook and instagram]
 ---
 
 # How to Write a Simple Brand Voice Guide for Your Social Media Posts
 
-Scroll through the Facebook or Instagram page of many small businesses and you will notice something: some posts sound formal, some sound like a text to a friend, and some sound like they were written by a different company altogether. That usually happens because different people write the posts, or because the owner writes them in a hurry between other jobs.
+Scroll through the Facebook or Instagram page of many businesses and you will notice something: some posts sound formal, some sound like a text to a friend, and some sound like they were written by a different company altogether. That usually happens because different people write the posts, or because the owner writes them in a hurry between other jobs.
 
 A brand voice guide fixes this. It does not need to be a long marketing document. One page is enough to make your posts sound like the same business every time, no matter who writes them.
 
@@ -89,8 +89,8 @@ Save the guide where everyone who writes posts can find it, and read it before w
 - Guidelines for replying to comments and complaints
 - Saved in one shared place and reviewed regularly
 
-## Let Elirin keep your brand voice consistent
+## Let EliRin keep your brand voice consistent
 
-Once your voice is written down, keeping it consistent is much easier with the right tool. **Elirin** is an AI marketing platform with an AI Marketing Agent that helps you plan, create, review and publish social media marketing for Facebook and Instagram. Its Brand Brain holds your business's brand voice and details, so content in Creative Studio, campaigns, the Social Calendar and the Approval Center all start from the same voice, and Analytics shows you the results.
+Once your voice is written down, keeping it consistent is much easier with the right tool. EliRin is an AI marketing platform for Facebook and Instagram. Its Brand Brain holds your business details and brand voice, so the posts, photos and videos you create start from the same place every time. You review everything, then publish or schedule it.
 
-👉 **[Discover Elirin at elirin.ca](https://elirin.ca)**
+**[Start at elirin.ca →](https://elirin.ca)**
