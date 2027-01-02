@@ -79,5 +79,6 @@ At the end of the week, look at which angle got the most comments, saves, shares
 ## Create and publish the week with EliRin
 
 EliRin is an AI marketing platform that helps you turn one idea into a week of content. Describe your business once in Brand Brain, then create posts, product photos, Reels and short videos with AI. Schedule them on the calendar, and EliRin publishes them to Facebook and Instagram for you.
+Once the week is live, EliRin's AI Visibility check shows how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, and whether you are mentioned.
 
 **[Start at elirin.ca →](https://elirin.ca)**

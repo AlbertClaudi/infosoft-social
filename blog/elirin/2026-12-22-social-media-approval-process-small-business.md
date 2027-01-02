@@ -91,5 +91,6 @@ If approvals keep slowing things down, simplify. If mistakes keep getting throug
 ## Plan, review and publish with EliRin
 
 EliRin is an AI marketing platform that keeps the whole routine in one place. It helps you create posts, product photos and Reels for Facebook and Instagram, and Brand Brain keeps your business details and brand voice consistent. You check every post before it goes out, then publish it or schedule it on the calendar. Content created with AI can be labelled as AI, so your followers always know.
+And because customers now ask AI for recommendations too, EliRin's AI Visibility check shows how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, and whether you are mentioned.
 
 **[Start at elirin.ca →](https://elirin.ca)**

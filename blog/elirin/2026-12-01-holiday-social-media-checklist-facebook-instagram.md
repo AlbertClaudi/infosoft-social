@@ -106,5 +106,6 @@ Write down a few notes now, and next year's holiday plan will be half done.
 ## Let EliRin help with your holiday campaign
 
 If the holiday rush leaves no time for social media, EliRin is an AI marketing platform that helps you create posts, product photos and Reels, and publish them to Facebook and Instagram. You set up your business once in Brand Brain, create everything in one sitting, and schedule it on the calendar before the busy weeks begin. Nothing goes live until you are happy with it, and the results show you what worked.
+Holiday shoppers increasingly ask AI for ideas, too. EliRin's AI Visibility check shows how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, and whether you are mentioned.
 
 **[Start at elirin.ca →](https://elirin.ca)**

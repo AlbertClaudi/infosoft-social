@@ -92,6 +92,6 @@ Over a few months, your plan gets sharper because it is based on what *your* aud
 
 If planning, writing and scheduling still feels like too much, EliRin is an AI marketing platform built for exactly this. You describe your business once in Brand Brain. Then EliRin helps you create posts, product photos, Reels and short videos with AI, and publishes them to Facebook and Instagram. Schedule the month on the calendar, and nothing goes out until you are happy with it.
 
-EliRin can also check how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, so you can see whether you are mentioned.
+With AI Visibility, EliRin also checks how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, so you can see whether you are mentioned.
 
 **[Start at elirin.ca →](https://elirin.ca)**

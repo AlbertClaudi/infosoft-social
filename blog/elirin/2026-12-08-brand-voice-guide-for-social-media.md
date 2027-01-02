@@ -92,5 +92,6 @@ Save the guide where everyone who writes posts can find it, and read it before w
 ## Let EliRin keep your brand voice consistent
 
 Once your voice is written down, keeping it consistent is much easier with the right tool. EliRin is an AI marketing platform for Facebook and Instagram. Its Brand Brain holds your business details and brand voice, so the posts, photos and videos you create start from the same place every time. You review everything, then publish or schedule it.
+Your voice matters beyond social media as well. EliRin's AI Visibility check shows how ChatGPT, Gemini and Claude answer when people ask about businesses like yours, and whether you are mentioned.
 
 **[Start at elirin.ca →](https://elirin.ca)**
